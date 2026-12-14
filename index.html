@@ -2582,6 +2582,187 @@ i.zH,.uis.zH{background:#7E57C2}
 #dive .kcw>.kc .kl{font-size:13px;white-space:normal;text-overflow:clip;line-height:1.25}
 
 
+/* ---------- plan on a page v6 ---------- */
+.p6w{gap:8px;position:relative}
+.p6top{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.p6top h2{font-size:27px;font-family:var(--hf);font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.p6top .mpf{justify-content:flex-end}
+.p6card{padding:0!important;overflow:hidden;border-radius:18px!important}
+.p6{--lw:214px;display:flex;flex-direction:column;font-size:12.5px}
+/* calendar header: months as tiles that carry the go-lives */
+.p6cal{display:grid;grid-template-columns:var(--lw) 1fr;background:#0D2E4A;color:#fff}
+.p6c{display:flex;align-items:center;gap:10px;padding:0 16px;background:linear-gradient(135deg,#0D2E4A,#164D7C)}
+.p6c b{font-size:40px;font-weight:800;line-height:1;color:#FFB066;letter-spacing:-.03em}
+.p6c span{font-size:12px;font-weight:600;line-height:1.3;opacity:.85}
+.p6ms{position:relative;height:94px}
+.p6m{position:absolute;top:0;bottom:0;border-left:1px solid rgba(255,255,255,.14);display:flex;flex-direction:column;padding:7px 4px 6px 6px;gap:4px}
+.p6m.alt{background:rgba(255,255,255,.045)}
+.p6m.has{background:linear-gradient(180deg,rgba(255,176,102,.18),rgba(255,176,102,.04))}
+.p6mn{position:relative;z-index:1;display:flex;align-items:baseline;gap:4px;white-space:nowrap}
+.p6mn b{font-size:13px;font-weight:800;letter-spacing:.02em}
+.p6mn small{font-size:10.5px;font-weight:800;color:#FFB066}
+.p6gl{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.p6chip{display:flex;align-items:center;gap:4px;min-width:0;border:0;border-radius:999px;padding:1px 6px 1px 2px;background:#fff;color:#0D2E4A;font:inherit;font-size:10.5px;font-weight:700;line-height:15px;white-space:nowrap;cursor:pointer;transition:opacity .2s,transform .15s;animation:p6pop .35s ease both;animation-delay:.3s}
+.p6chip:hover{transform:translateX(2px)}
+.p6chip em{font-style:normal;flex:none;min-width:15px;height:15px;border-radius:50%;background:var(--c);color:#0D2E4A;font-size:9.5px;font-weight:800;display:grid;place-items:center;margin-left:1px}
+.p6chip.dim{opacity:.3}
+@keyframes p6pop{from{opacity:0;transform:translateY(4px)}}
+.p6tg{position:absolute;top:0;bottom:0;z-index:0}
+.p6tg.up{background:rgba(120,200,120,.22);border-left:1px dashed rgba(150,220,150,.7);border-right:1px dashed rgba(150,220,150,.7)}
+.p6tg.hol{background:repeating-linear-gradient(135deg,rgba(242,140,40,.95) 0 3px,rgba(242,140,40,.25) 3px 7px)}
+/* body */
+.p6body{position:relative}
+.p6ov{position:absolute;top:0;bottom:0;left:var(--lw);right:0;pointer-events:none;z-index:0}
+.p6gr{position:absolute;top:0;bottom:0;border-left:1px solid var(--line)}
+.p6gr.alt{background:var(--ld23,#F3F8FA)}
+.p6up{position:absolute;top:0;bottom:0;background:rgba(90,170,90,.14);border-left:1.5px dashed rgba(60,140,60,.5);border-right:1.5px dashed rgba(60,140,60,.5)}
+.p6hol{position:absolute;top:0;bottom:0;z-index:2;background:repeating-linear-gradient(135deg,rgba(242,140,40,.85) 0 3px,rgba(242,140,40,.16) 3px 7px);border-left:1.5px solid #F28C28;border-right:1.5px solid #F28C28}
+.p6s{position:relative;z-index:3;display:flex;align-items:center;gap:10px;height:26px;padding:0 16px;background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.p6s::before{content:"";width:8px;height:8px;border-radius:2px;transform:rotate(45deg);background:#F28C28}
+.p6s.p6sws::before{background:#0F8F8F}
+.p6s b{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.p6s span{font-size:11.5px;color:var(--muted)}
+.p6r{position:relative;display:grid;grid-template-columns:var(--lw) 1fr;transition:opacity .25s}
+.p6r.p6big{height:48px}
+.p6r.p6sm{height:39px}
+.p6r+.p6r{border-top:1px dashed color-mix(in srgb,var(--line) 70%,transparent)}
+.p6r.dim{opacity:.18}
+.p6l{position:relative;z-index:3;display:flex;flex-direction:column;justify-content:center;gap:1px;text-align:left;padding:0 10px 0 16px;background:var(--card);border:0;border-right:1px solid var(--line);cursor:pointer;font:inherit;color:inherit;min-width:0}
+.p6l::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:4px;border-radius:0 4px 4px 0;background:var(--rc);transition:width .2s}
+.p6l:hover::before,.p6r.hot .p6l::before{width:7px}
+.p6r.hot .p6l{background:color-mix(in srgb,var(--rc) 14%,var(--card))}
+.p6n{display:flex;align-items:center;gap:7px;min-width:0}
+.p6n em{flex:none;font-style:normal;width:20px;height:20px;border-radius:6px;display:grid;place-items:center;background:var(--rc);color:#0D2E4A;font-size:11px;font-weight:800}
+.p6n em.d{width:9px;height:9px;border-radius:50%;margin:0 5px 0 4px}
+.p6n b{font-size:14px;font-weight:700;white-space:nowrap}
+.p6r.p6sm .p6n b{font-size:13px}
+.p6l small{font-size:11px;color:var(--muted);white-space:nowrap;padding-left:27px}
+.p6r.p6sm .p6l small{font-size:10.5px}
+.p6l small.itar{align-self:flex-start;margin-left:27px;padding:0 6px;border-radius:5px;background:#0D2E4A;color:#fff;font-weight:700}
+[data-theme=dark] .p6l small.itar{background:#5FA8E8;color:#0A1826}
+.p6t{position:relative;z-index:1}
+.p6b{position:absolute;top:50%;height:24px;margin-top:-12px;background:var(--c);color:var(--t);display:flex;align-items:center;overflow:hidden;border-radius:4px;margin-left:1px;box-shadow:0 1px 2px rgba(13,46,74,.18),inset 0 -2px 0 rgba(0,0,0,.1);transform-origin:left;animation:p6in .6s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*45ms);transition:opacity .25s,filter .25s}
+.p6r.p6sm .p6b{height:18px;margin-top:-9px}
+.p6b.f{border-top-left-radius:13px;border-bottom-left-radius:13px}
+.p6b.z{border-top-right-radius:13px;border-bottom-right-radius:13px}
+.p6b span{padding:0 9px;font-size:11.5px;font-weight:800;white-space:nowrap}
+.p6r.p6sm .p6b span{font-size:10.5px;padding:0 8px}
+.p6b[data-k=run5] span{padding-left:17px}
+.p6r .p6b.l2{height:17px;margin-top:0;top:6px}
+.p6r .p6b.l2.ln1{top:27px}
+.p6b.l2 span{font-size:10px;padding:0 7px}
+.p6b.dim{opacity:.13;filter:grayscale(1)}
+@keyframes p6in{from{transform:scaleX(0);opacity:0}}
+.p6go{position:absolute;top:50%;z-index:4;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#E0A400;color:#fff;font-style:normal;font-size:13px;line-height:22px;text-align:center;box-shadow:0 0 0 3px var(--card),0 2px 6px rgba(0,0,0,.3);animation:p6st .4s ease both;animation-delay:calc(var(--i)*45ms + .5s)}
+.p6r.p6sm .p6go{width:18px;height:18px;line-height:18px;font-size:11px}
+@keyframes p6st{from{transform:translate(-50%,-50%) scale(0)}}
+/* footer: the phase flow is the legend */
+.p6foot{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.p6flow{display:flex;align-items:center}
+.p6pk{position:relative;border:0;background:var(--c);color:var(--t);font:inherit;font-size:12px;font-weight:800;height:26px;padding:0 14px 0 20px;margin-left:-6px;clip-path:polygon(0 0,calc(100% - 9px) 0,100% 50%,calc(100% - 9px) 100%,0 100%,9px 50%);cursor:pointer;transition:filter .2s,transform .15s}
+.p6pk:first-child{margin-left:0;padding-left:12px;clip-path:polygon(0 0,calc(100% - 9px) 0,100% 50%,calc(100% - 9px) 100%,0 100%);border-radius:6px 0 0 6px}
+.p6pk:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.p6pk.on{box-shadow:inset 0 -3px 0 #F28C28;filter:saturate(1.2)}
+.p6usa{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+.p6usa b{color:var(--ink);font-weight:700;margin-right:2px}
+.p6usa i{font-style:normal;font-weight:800;font-size:11px;padding:2px 8px;border-radius:999px;background:var(--c);color:var(--t,#fff)}
+.p6key{display:flex;align-items:center;gap:14px;margin-left:auto;font-size:12px;color:var(--muted)}
+.p6key span{display:inline-flex;align-items:center;gap:6px}
+.p6key .k{display:inline-block;width:16px;height:12px;border-radius:2px;font-style:normal}
+.p6key .k.go{width:16px;height:16px;border-radius:50%;background:#E0A400;color:#fff;font-size:10px;line-height:16px;text-align:center}
+.p6key .k.up{background:rgba(90,170,90,.25);border:1.5px dashed rgba(60,140,60,.6)}
+.p6key .k.hol{background:repeating-linear-gradient(135deg,rgba(242,140,40,.85) 0 3px,rgba(242,140,40,.18) 3px 7px);border:1px solid #F28C28}
+.p6i:empty{display:none}
+.p6i{position:absolute;left:50%;bottom:44px;transform:translateX(-50%);z-index:20;width:max-content;max-width:1100px;background:#0D2E4A;color:#fff;border-radius:14px;padding:9px 12px 9px 16px;box-shadow:0 10px 30px rgba(13,46,74,.35);display:flex;align-items:center;gap:12px}
+.p6i b{white-space:nowrap}
+.p6i span{font-size:13px;opacity:.9}
+.p6i .btn2{flex:none}
+@media (prefers-reduced-motion:reduce){.p6b,.p6go,.p6chip{animation:none}}
+.p6r .p6b[data-k=run5] span{padding-left:18px}
+.p6s{justify-content:flex-start!important;text-align:left}
+.p6ms{overflow:visible}
+.p6r .p6b.ge span{padding-left:6px}
+.p6w .p6i{display:flex!important;flex-wrap:nowrap!important;align-items:center;gap:12px;min-height:0;width:max-content;max-width:1200px;padding:10px 12px 10px 18px}
+.p6w .p6i:empty{display:none!important}
+.p6w .p6i>span{color:#fff!important;opacity:.9;font-size:13px;flex:1 1 auto;min-width:0}
+.p6w .p6i>b{color:#FFB066!important;font-size:14px}
+.p6w .p6i .btn2{background:#fff;color:#0D2E4A;border-color:#fff;white-space:nowrap}
+.p6w .p6i .btn2.pri{background:#F28C28;color:#fff;border-color:#F28C28}
+.p6w .p6i>b{white-space:nowrap;margin-right:6px;flex:none}
+
+/* ---------- USA detailed plan v6 ---------- */
+.u5{flex:1;min-height:0;display:flex;flex-direction:column;gap:6px;--tw:118px;--lw:372px;--rh:15.6px}
+.u5card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.u5hd{display:grid;grid-template-columns:var(--lw) 1fr;background:#0D2E4A;color:#fff}
+.u5corner{display:flex;flex-direction:column;justify-content:center;padding:0 16px;background:linear-gradient(135deg,#0D2E4A,#164D7C)}
+.u5corner b{font-size:15px;font-weight:800}
+.u5corner span{font-size:11.5px;opacity:.75}
+.u5ht{position:relative}
+.u5ph{position:relative;height:22px;margin:4px 0 3px}
+.u5ph span{position:absolute;top:0;bottom:0;display:flex;align-items:center;justify-content:center;background:var(--c);color:var(--t);clip-path:polygon(0 0,calc(100% - 8px) 0,100% 50%,calc(100% - 8px) 100%,0 100%,8px 50%);margin-left:-3px;padding:0 8px}
+.u5ph span:first-child{clip-path:polygon(0 0,calc(100% - 8px) 0,100% 50%,calc(100% - 8px) 100%,0 100%);margin-left:0}
+.u5ph b{font-size:11.5px;font-weight:800;white-space:nowrap}
+.u5mo{position:relative;height:28px;border-top:1px solid rgba(255,255,255,.14)}
+.u5mo>span{position:absolute;top:0;bottom:0;border-left:1px solid rgba(255,255,255,.16)}
+.u5mo>span b{position:absolute;left:6px;top:2px;font-size:12px;font-weight:800}
+.u5mo em{position:absolute;left:0;right:0;bottom:2px;height:11px;font-style:normal}
+.u5mo em i{position:absolute;font-style:normal;font-size:9px;font-weight:700;opacity:.55;padding-left:4px}
+.u5body{position:relative}
+.u5ov{position:absolute;top:0;bottom:0;left:var(--lw);right:0;pointer-events:none}
+.u5gr{position:absolute;top:0;bottom:0;border-left:1px solid var(--line)}
+.u5gr.alt{background:var(--ld23,#F3F8FA)}
+.u5up{position:absolute;top:0;bottom:0;background:rgba(90,170,90,.13);border-left:1.5px dashed rgba(60,140,60,.45);border-right:1.5px dashed rgba(60,140,60,.45)}
+.u5g{position:relative;display:grid;grid-template-columns:var(--tw) 1fr;border-top:3px solid var(--bg2);animation:up .35s ease both;animation-delay:calc(var(--k)*50ms)}
+.u5g:first-child{border-top:0}
+.u5tag,.u5tags{position:relative;z-index:2;background:var(--card)}
+.u5tag{display:flex;flex-direction:column;justify-content:center;gap:1px;padding:0 10px 0 14px;background:color-mix(in srgb,var(--c) 16%,var(--card));border-right:1px solid var(--line)}
+.u5tag::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--c)}
+.u5tag b{font-size:11.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--ink)}
+.u5tag small{font-size:11px;font-weight:600;color:var(--muted)}
+.u5tags{display:flex;flex-direction:column}
+.u5tag.sub{border-top:1px solid color-mix(in srgb,var(--line) 80%,transparent)}
+.u5tag.sub:first-child{border-top:0}
+.u5tag.sub b{letter-spacing:.02em;text-transform:none;font-size:12px}
+.u5sub+.u5sub{border-top:1px dashed var(--line)}
+.u5r{position:relative;display:grid;grid-template-columns:calc(var(--lw) - var(--tw)) 1fr;height:var(--rh);align-items:center}
+.u5r:hover{background:color-mix(in srgb,#5C9BD4 8%,transparent)}
+.u5l{position:relative;z-index:2;height:100%;display:flex;align-items:center;padding:0 10px;background:var(--card);border-right:1px solid var(--line);font-size:12.5px;white-space:nowrap}
+.u5r:hover .u5l{background:color-mix(in srgb,#5C9BD4 8%,var(--card))}
+.u5t{position:relative;height:100%;z-index:1}
+.u5b{position:absolute;top:50%;height:12px;margin-top:-6px;border-radius:7px;background:var(--c);color:var(--t);display:flex;align-items:center;overflow:hidden;box-shadow:0 1px 2px rgba(13,46,74,.18);transform-origin:left;animation:p6in .5s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--k)*60ms + .1s)}
+.u5b.in{height:14px;margin-top:-7px}
+.u5b span{padding:0 7px;font-size:10px;font-weight:800;white-space:nowrap}
+.u5wk{position:absolute;top:50%;transform:translateY(-50%);font-size:10.5px;font-weight:700;color:var(--muted);white-space:nowrap}
+.u5gol .u5l b{color:#B7791F;font-weight:800}
+.u5star{position:absolute;top:50%;transform:translate(-50%,-50%);width:17px;height:17px;border-radius:50%;background:#E0A400;color:#fff;font-style:normal;font-size:11px;line-height:17px;text-align:center;box-shadow:0 0 0 2px var(--card),0 1px 4px rgba(0,0,0,.3);z-index:3}
+.u5wk.gol{color:#B7791F;font-weight:800}
+.u5g.ocm .u5r{height:30px}
+.u5seg{position:absolute;top:4px;bottom:4px;margin-left:1px;width:calc(100% - 2px);border-radius:8px;background:#7E57C2;color:#fff;display:flex;align-items:center;overflow:hidden}
+.u5seg span{padding:0 8px;font-size:10.5px;font-weight:800;line-height:1.1}
+.u5leg{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;font-size:12px;color:var(--muted);padding:0 4px}
+.u5leg span{display:inline-flex;align-items:center;gap:6px}
+.u5leg .k{display:inline-block;width:16px;height:12px;border-radius:2px;font-style:normal}
+.u5leg .k.up{background:rgba(90,170,90,.25);border:1.5px dashed rgba(60,140,60,.6)}
+.u5leg .k.go{width:16px;height:16px;border-radius:50%;background:#E0A400;color:#fff;font-size:10px;line-height:16px;text-align:center}
+.u5leg .k.ocm{background:#7E57C2;border-radius:4px}
+.u5tag.one{flex-direction:row;align-items:center;justify-content:flex-start;gap:6px}
+.u5l{font-size:12px}
+/* v6b (Ved 18:44): more room for the USA plan: compact dive header, toggle sits in the chart corner */
+.dive:has(.dpane.on .u5) .dhead .kick{display:none}
+.dive:has(.dpane.on .u5) .dhead h2{font-size:24px;line-height:1.15}
+.upw:has(.u5){position:relative;height:var(--u5h,700px)!important}
+.upw:has(.u5)>.upseg{position:absolute;left:12px;top:15px;z-index:6}
+.upw:has(.u5) .u5corner>*{visibility:hidden}
+.upw:has(.u5) .u5{--rh:var(--u5rh,17.9px)}
+.upw:has(.u5) .u5b{height:13px;margin-top:-6.5px}.upw:has(.u5) .u5b.in{height:15px;margin-top:-7.5px}
+
+/* qa14: USA Deploy sub-rows use the same time scale as every other row (bars and go-live star were offset) */
+.rg .rgg .rgsr .rgr{grid-template-columns:calc(var(--lw) - 138px) 1fr}.upw .rg{--lw:414px}.rg .rgsg{grid-template-columns:108px 1fr}
+/* qa14: Interfaces summary, the big number never touches its text */
+.uisum>div>b{flex:none;min-width:2.2ch;text-align:center;line-height:1}.uisum>div>span:last-child{flex:1;min-width:0}.uisum>div>.gmd{flex:none}.uisum>div{gap:16px!important}
+.kb.ind,.mb.ind{background-image:none!important;outline:none!important;opacity:1!important}
+/* proof check: UK site list (9 sites) was cut at the bottom */
+.slist.many{gap:5px!important;align-content:start}.slist.many .srow{padding-top:6px!important;padding-bottom:6px!important;min-height:0!important}
 /* qa14: never clip the Next label */
 .rnav .btn.pri{width:auto;min-width:236px}.rnav .btn .nx small{max-width:none;overflow:visible;text-overflow:clip}
 </style>
@@ -2647,7 +2828,7 @@ const LIVE=[{n:'Toronto / Canada',u:8,lat:43.65,lon:-79.38},{n:'Guadalajara (MX)
 const WAVES=[
  {id:'ce',no:1,name:'Central Europe',short:'C. Europe',cc:'PL · CZ · HU',col:'#FF9933',go:'2027-02-01',goTxt:'1 Feb 2027',goW:W('Feb',1,27),
   window:'14 weeks · from 28 Oct 2026',users:'47+',usersN:47,
-  tiles:[['users','47+','Users','Named users moving from the MDS ERP to S/4HANA Cloud Public Edition'],['map-pin','6','Sites','3 in Hungary · 2 in Poland · 1 in Czech Republic'],['list-checks','120+4','GSI to be rolled out','Best-practice scope items (GSI) confirmed to L3 at the Prepare baseline']],
+  tiles:[['users','47+','Users','Named users moving from the MDS ERP to S/4HANA Cloud Public Edition'],['map-pin','6','Sites','3 in Hungary · 2 in Poland · 1 in Czech Republic'],['list-checks','170','GSI to be rolled out','Best-practice scope items (GSI) confirmed to L3 at the Prepare baseline']],
   sites:[['Poland',25,'2 sites'],['Czech Republic',15,'1 site'],['Hungary',7,'3 sites']],
   facts:[['rocket','Go-live','Monday 1 Feb 2027'],['calendar-range','Project window','28 Oct 2026 to go-live on 1 Feb 2027'],['heart-pulse','Hypercare','4 weeks, to 26 Feb 2027'],['server','Platform','Same S/4HANA Cloud tenant as Canada and Mexico'],['power','Legacy','MDS ERP shut down by 12 Mar 2027']],
   hub:'Replace the MDS ERP with S/4HANA Cloud',hubTxt:'Poland, Czech Republic and Hungary join Canada and Mexico on the existing S/4HANA Cloud Public Edition tenant, using the CA/MX solution as the template. Go-live 1 Feb 2027.',
@@ -2659,7 +2840,7 @@ const WAVES=[
   window:'13 weeks · from 1 Dec 2026',users:'20+',usersN:20,
   tiles:[['rocket','1 Mar','Go-live','1 Mar 2027 (Monday)'],['calendar-range','13 wks','Project window','1 Dec 2026 to go-live, then 4 weeks of hypercare'],['users','20+','Users','20 branch users at Monterrey (MX)']],
   sites:[['Monterrey',20,'branch users']],
-  facts:[['server','Platform','Same S/4HANA Cloud tenant as Canada, Mexico and Central Europe'],['git-branch','Approach','Delta on the existing template'],['list-checks','GSI to roll out','Scope items confirmed in Prepare and shown in Fit-to-Standard'],['landmark','Localization','Reuse Mexico localization live for Guadalajara; validate site-specific needs'],['map-pin','Monterrey, Mexico','Second Mexican rollout after Guadalajara, so Mexico localization and the Guadalajara template can be reused']],
+  facts:[['server','Platform','Same S/4HANA Cloud tenant as Canada, Mexico and Central Europe'],['git-branch','Approach','Delta on the existing template'],['list-checks','GSI to roll out','170 scope items, the same set as every region; shown in Fit-to-Standard'],['landmark','Localization','Reuse Mexico localization live for Guadalajara; validate site-specific needs'],['map-pin','Monterrey, Mexico','Second Mexican rollout after Guadalajara, so Mexico localization and the Guadalajara template can be reused']],
   hub:'Extend the live Mexico solution to Monterrey',hubTxt:'Monterrey joins Guadalajara on the same S/4HANA Cloud tenant. Go-live 1 Mar 2027.',
   scope:[['Replace the legacy ERP','Retire the legacy ERP at Monterrey and move order-to-cash, procure-to-pay, warehouse and finance onto S/4HANA.'],['GSI roll-out','Confirm best-practice scope items (GSI) to L3, reusing the Guadalajara scope baseline and showing only the delta to the business.'],['Mexico localization','Reuse the Mexico e-invoicing, tax and banking set-up already live; validate Monterrey-specific tax registrations and banks.'],['Build, test and cutover','Delta configuration, SIT and UAT with regression on live entities, mock loads, dress rehearsal and Go / No-Go.'],['Training, OCM and hypercare','Role-based training, change champions at Monterrey, four weeks of hypercare and legacy decommissioning.']],
   pins:[['Monterrey',25.69,-100.32]],
@@ -2669,7 +2850,7 @@ const WAVES=[
   window:'18 weeks · from 1 Dec 2026',users:'99+',usersN:99,
   tiles:[['rocket','5 Apr','Go-live','5 Apr 2027 (Monday)'],['calendar-range','18 wks','Project window','1 Dec 2026 to go-live, then 4 weeks of hypercare'],['users','99+','Users','99 users across HK, China, Singapore and Taiwan']],
   sites:[['Shenzhen',35],['Taiwan',23],['Singapore',18],['Shanghai',17],['Hong Kong',6]],
-  facts:[['server','Platform','Same S/4HANA Cloud tenant as Canada, Mexico and Central Europe'],['git-branch','Approach','Delta on the existing template'],['list-checks','GSI to roll out','Scope items confirmed in Prepare and shown in Fit-to-Standard'],['landmark','Localization','Multi-country: HK, China, Singapore and Taiwan, scoped in Prepare']],
+  facts:[['server','Platform','Same S/4HANA Cloud tenant as Canada, Mexico and Central Europe'],['git-branch','Approach','Delta on the existing template'],['list-checks','GSI to roll out','170 scope items, the same set as every region; shown in Fit-to-Standard'],['landmark','Localization','Multi-country: HK, China, Singapore and Taiwan, scoped in Prepare']],
   hub:'Bring five Asian sites onto the global template',hubTxt:'HK, Shanghai, Shenzhen, Singapore and Taiwan join the S/4HANA Cloud tenant. 18-week window, go-live 5 Apr 2027.',
   scope:[['Replace the legacy ERP','Retire the legacy ERPs used at the Asian sites and move core processes to S/4HANA.'],['GSI roll-out','Confirm best-practice scope items (GSI) to L3 on the global template and show the delta to the business in Explore.'],['Localization and tax','Country-specific tax, e-invoicing and banking requirements for HK, China, Singapore and Taiwan, scoped in Prepare and validated by local tax.'],['Build, test and cutover','Delta design, build, SIT and UAT across time zones, mock loads, dress rehearsal and Go / No-Go.'],['Training, OCM and hypercare','Local-language training and change support for each site, four weeks of hypercare, legacy decommissioning.']],
   pins:[['Hong Kong',22.3,114.17],['Shanghai',31.23,121.47],['Shenzhen',22.54,114.06],['Singapore',1.35,103.82],['Taiwan',23.7,121.0]],
@@ -2679,7 +2860,7 @@ const WAVES=[
   window:'22 weeks · from 3 Feb 2027',users:'152+',usersN:152,
   tiles:[['rocket','5 Jul','Go-live','5 Jul 2027 (Monday)'],['calendar-range','22 wks','Project window','3 Feb 2027 to go-live, then 4 weeks of hypercare'],['users','152+','Users','142 across 8 listed UK sites + 10 in Dundalk']],
   sites:[['Woodgate Valley',58],['Burton',22],['Brierley Hill',18],['Preston',15],['Glasgow',10],['Dundalk (Ireland)',10],['Aylesbury',9],['Antrim',7],['Hull',3]],
-  facts:[['server','Platform','Same S/4HANA Cloud tenant as Canada, Mexico and Central Europe'],['git-branch','Approach','Delta on the existing template'],['list-checks','GSI to roll out','Scope items confirmed in Prepare and shown in Fit-to-Standard'],['landmark','Localization','UK and Ireland tax and reporting, scoped in Prepare']],
+  facts:[['server','Platform','Same S/4HANA Cloud tenant as Canada, Mexico and Central Europe'],['git-branch','Approach','Delta on the existing template'],['list-checks','GSI to roll out','170 scope items, the same set as every region; shown in Fit-to-Standard'],['landmark','Localization','UK and Ireland tax and reporting, scoped in Prepare']],
   hub:'Roll the template out to the UK and Dundalk',hubTxt:'ST UK sites and Dundalk (IE) join the tenant. 22-week window, go-live 5 Jul 2027.',
   scope:[['Replace the legacy ERP','Retire the legacy ERPs at ST UK sites and Dundalk and move core processes to S/4HANA.'],['GSI roll-out','Confirm best-practice scope items (GSI) to L3, show the delta to the business and keep to the clean core.'],['Localization and tax','UK and Irish VAT, reporting and banking requirements, plus cross-border UK–EU trade flows, scoped in Prepare.'],['Build, test and cutover','Delta design and build, SIT, UAT, two mock loads, dress rehearsal and Go / No-Go.'],['Training, OCM and hypercare','Role-based training and change management across UK and Irish sites, four weeks of hypercare, legacy decommissioning.']],
   pins:[['Woodgate Valley',52.44,-2.0],['Burton',52.8,-1.63],['Brierley Hill',52.48,-2.12],['Preston',53.76,-2.7],['Glasgow',55.86,-4.25],['Aylesbury',51.82,-0.81],['Antrim',54.72,-6.21],['Hull',53.74,-0.33],['Dundalk',54.0,-6.4]],
@@ -2690,11 +2871,11 @@ const WAVES=[
   tiles:[['rocket','1 Oct','Go-live','Friday 1 Oct 2027'],['calendar-range','39 wks','Project window','1 Jan 2027 to go-live, then 4 weeks of hypercare'],['users','618','Users','Branch total for the non-ITAR sites']],
   sites:[['Other USA',507],['Southern',93],['Apollo USA',18]],
   sitesNote:'Apollo USA 18 = Bensalem 11 + Carol Stream 7. Non-ITAR sites only.',
-  facts:[['server','Platform','Same S/4HANA Cloud tenant as Canada, Mexico and Central Europe'],['git-branch','Approach','Delta on the existing template'],['list-checks','GSI scope items','198 activated in the Supply Technologies tenant; Fit-to-Standard confirms the USA backlog'],['landmark','Localization','US / Canada tax already live; Southern-site delta handled in Fit-to-Standard']],
+  facts:[['server','Platform','Same S/4HANA Cloud tenant as Canada, Mexico and Central Europe'],['git-branch','Approach','Delta on the existing template'],['list-checks','GSI to roll out','170 scope items, the same set as every region; Fit-to-Standard confirms the USA backlog'],['landmark','Localization','US / Canada tax already live; Southern-site delta handled in Fit-to-Standard']],
   hub:'Bring USA + Southern onto S/4HANA',hubTxt:'USA + Southern (non-ITAR) joins the tenant: 4 company codes, 69 plants and 618 users. Prepare starts in January 2027, the pilot runs in August and go-live is Friday 1 Oct 2027.',
-  scope:[['Move off MDS','MDS, the legacy system, is replaced: 4 company codes and 69 plants move to S/4HANA Cloud Public Edition.'],['GSI roll-out','198 scope items are already activated in the Supply Technologies tenant. Fit-to-Standard workshops confirm the USA backlog and show the business only the delta to the template.'],['Scope boundaries','Non-ITAR sites only. US and Canadian localization already live on the tenant is reused.'],['Build, test and cutover','System configuration and build, mock load, SIT, training, UAT and cutover preparation, then pilot cutover, a pilot run parallel to production and the production cutover.'],['OCM and hypercare','A dedicated USA OCM track in every phase, from strategy and stakeholder analysis to go-live communications, then hypercare after go-live.']],
+  scope:[['Move off MDS','MDS, the legacy system, is replaced: 4 company codes and 69 plants move to S/4HANA Cloud Public Edition.'],['GSI roll-out','170 GSI scope items roll out, the same set as every region. Fit-to-Standard workshops confirm the USA backlog and show the business only the delta to the template.'],['Scope boundaries','Non-ITAR sites only. US and Canadian localization already live on the tenant is reused.'],['Build, test and cutover','System configuration and build, mock load, SIT, training, UAT and cutover preparation, then pilot cutover, a pilot run parallel to production and the production cutover.'],['OCM and hypercare','A dedicated USA OCM track in every phase, from strategy and stakeholder analysis to go-live communications, then hypercare after go-live.']],
   pins:[],region:[37,-92],
-  plan:[['prep',W('Jan',1,27),W('Feb',4,27),'Jan W1 – Feb W4 · 8 wks'],['explore',W('Feb',1,27),W('Mar',4,27),'Feb W1 – Mar W4 · 8 wks'],['build',W('Apr',1,27),W('May',4,27),'Apr W1 – May W4 · 8 wks'],['mock',W('May',1,27),W('May',4,27),'May W1 – May W4 · 4 wks'],['sit',W('Jun',1,27),W('Jun',2,27),'Jun W1 – Jun W2 · 2 wks'],['train',W('Jun',1,27),W('Jun',3,27),'Jun W1 – Jun W3 · 3 wks'],['uat',W('Jun',2,27),W('Jun',4,27),'Jun W2 – Jun W4 · 3 wks'],['cpilot',W('Jul',1,27),W('Jul',4,27),'Jul W1 – Jul W4 · cutover for pilot'],['pilot',W('Aug',1,27),W('Aug',4,27),'Aug W1 – Aug W4 · pilot run in the quality system'],['prd',W('Sep',1,27),W('Sep',4,27),'Sep W1 – Sep W4 · production cutover'],['hyper',W('Oct',1,27),W('Oct',4,27),'Oct W1 – Oct W4 · 4 wks']],
+  plan:[['prep',W('Jan',1,27),W('Jan',4,27),'Jan W1 – Jan W4 · 4 wks'],['explore',W('Feb',1,27),W('Mar',4,27),'Feb W1 – Mar W4 · 8 wks'],['build',W('Apr',1,27),W('May',4,27),'Apr W1 – May W4 · 8 wks'],['mock',W('May',1,27),W('May',4,27),'May W1 – May W4 · 4 wks'],['sit',W('Jun',1,27),W('Jun',2,27),'Jun W1 – Jun W2 · 2 wks'],['train',W('Jun',1,27),W('Jun',3,27),'Jun W1 – Jun W3 · 3 wks'],['uat',W('Jun',2,27),W('Jun',4,27),'Jun W2 – Jun W4 · 3 wks'],['cpilot',W('Jul',1,27),W('Jul',4,27),'Jul W1 – Jul W4 · cutover for pilot'],['pilot',W('Aug',1,27),W('Aug',4,27),'Aug W1 – Aug W4 · pilot run in the quality system'],['prd',W('Sep',1,27),W('Sep',4,27),'Sep W1 – Sep W4 · production cutover'],['hyper',W('Oct',1,27),W('Oct',4,27),'Oct W1 – Oct W4 · 4 wks']],
   src:DECK+', slides 23–26'}
 ];
 
@@ -2979,7 +3160,7 @@ V.hero=()=>`<div class="hero2"><div class="hbg" style="--ph:url('${IMG.p_warehou
    <button class="stat" data-open="@rollouts"><em>👥</em><b data-n="956">956</b><span>users, seven regions</span></button>
    <button class="stat" data-open="@approach"><em>☁️</em><b>1</b><span>shared S/4HANA tenant</span></button>
   </div>
-  <div class="hcta">${NEXT?`<button class="count" data-open="${NEXT.id}" style="border:0;text-align:left;margin:0">${I('timer')}<div><small>Next go-live · ${esc(NEXT.name)}</small><span style="font-weight:700">${fmtD(NEXT.d)}</span></div><div class="n">${daysTo(NEXT.d)}<small style="display:inline;margin-left:4px">days</small></div></button>`:''}<button class="btn2 pri big" data-start>${I('play')}Start the story</button></div>
+  <div class="hcta">${NEXT?`<button class="count" data-open="${NEXT.id}" style="border:0;text-align:left;margin:0">${I('timer')}<div><small>Next go-live · ${esc(NEXT.name)}</small><span style="font-weight:700">${fmtD(NEXT.d)}</span></div></button>`:''}<button class="btn2 pri big" data-start>${I('play')}Start the story</button></div>
   <p class="muted" style="font-size:14.5px;margin-top:12px">The USA + Southern count covers the non-ITAR sites.</p>
   
  </div>
@@ -3248,11 +3429,11 @@ function drawHub(root){$$('.hub',root).forEach(h=>{const s=$('svg.lines',h),c=$(
 const tabsHTML=(tabs)=>`<div class="dtabs" role="tablist">${tabs.map((t,i)=>`<button role="tab" class="${i?'':'on'}" data-t="${i}"><i>${i+1}</i>${t[0]}</button>`).join('')}</div>`;
 const paneHTML=(tabs)=>tabs.map((t,i)=>`<div class="dpane ${i?'':'on'}" data-p="${i}">${t[1]}</div>`).join('');
 function diveShell(o){return `<div class="dhead" style="--ph:url('${o.ph||IMG.ph2}')"><button class="close" id="dclose" aria-label="Close">${I('x')}</button><div class="in"><div><div class="kick" style="color:#FFB066">${esc(o.kick)}<span class="meta">${o.meta.map(m=>`<span>${o.flags?o.flags+' ':''}${esc(m)}</span>`).join('')}</span></div><h2>${esc(o.title)}</h2></div><div class="big"><small>${esc(o.bigL)}</small><b>${esc(o.big)}</b><small>${esc(o.bigS||'')}</small></div></div>${tabsHTML(o.tabs)}</div><div class="dbody"><div class="in">${paneHTML(o.tabs)}</div></div>`}
-const cd=d=>{const n=daysTo(d);return n>0?`in ${n} days`:n===0?'today':`${-n} days ago`};
+const cd=d=>'';
 const SRC=t=>'';
 
 /* ---------- first rollout: milestones + phase-wise deliverables (deliverables still being confirmed) ---------- */
-const CEMS=[['🚩','30 Oct 2026','Project kick-off (business and IT)'],['📐','12 Nov 2026','Prepare complete (Q-Gate 1): 120+4 GSI confirmed to L3'],['🚦','25 Jan 2027','Go / No-Go decision (proposed)'],['🚀','1 Feb 2027','Go-live'],['🩺','26 Feb 2027','End of 4 weeks of hypercare'],['🔌','12 Mar 2027','MDS ERP shut down']];
+const CEMS=[['🚩','30 Oct 2026','Project kick-off (business and IT)'],['📐','12 Nov 2026','Prepare complete (Q-Gate 1): 170 GSI confirmed to L3'],['🚦','25 Jan 2027','Go / No-Go decision (proposed)'],['🚀','1 Feb 2027','Go-live'],['🩺','26 Feb 2027','End of 4 weeks of hypercare'],['🔌','12 Mar 2027','MDS ERP shut down']];
 function ceDM(w){
  const ms=`<div class="card msl"><h3>🏁 Milestones</h3><div class="mrow">${CEMS.map((m,i)=>`<div class="mi" style="animation-delay:${i*.05}s"><span class="me">${m[0]}</span><b>${m[1]}</b><span>${esc(m[2])}</span></div>`).join('')}</div></div>`;
  const ph=`<div class="cel5" style="--n:${CEP.phases.length}">${CEP.phases.map((p,i)=>{const na=p.acts.length,nd=ceDels(p).length;return `<button class="cel5c" data-open="@ce-acts" data-cephase="${i}" style="--k:${i}"><span class="ci">${CEPI[p.name]}</span><b>${i+1} · ${esc(p.name)}</b><small>${ceDY(p.s)} – ${ceDY(p.f)}</small><span class="cnt"><span>📋 ${ceN(na,'activity')}</span><span>📦 ${ceN(nd,'deliverable')}</span></span>${p.gate?`<span class="gt">🏁 ${esc(p.gate.name)}</span>`:''}<span class="go">Open activities ${I('arrow-right')}</span></button>`}).join('')}</div>`;
@@ -3381,6 +3562,72 @@ AFTER.plan=v=>{
  $('#mpf',v).onclick=e=>{const b=e.target.closest('.mpc');if(b)set(b.dataset.f)};
  set('all');
 };
+/* ---------- plan on a page v6 (Ved, 14 Dec 18:33): the calendar tells the story ---------- */
+const X5HOL=8,X5N=53;
+const X5USA=[{k:'prep',s:9,e:12,t:'Jan 2027'},{k:'explore',s:13,e:20,t:'Feb – Mar 2027'},{k:'real',s:21,e:32,t:'Apr – Jun 2027'},
+ {k:'dep',s:33,e:36,t:'Jul 2027',n:'Pilot cutover',c:'#0B7F80'},{k:'dep',s:37,e:40,t:'Aug 2027',n:'Pilot',c:'#0F9A92'},{k:'dep',s:41,e:44,t:'Sep 2027',n:'PRD cutover',c:'#14B8A6',tc:'#06302F'},{k:'run5',s:45,e:48,t:'Oct 2027'}];
+function x5Rows(){
+ return mpRows().map(r=>{
+  if(r.sec)return r;
+  const o={...r,bars:(r.bars||[]).map(b=>({...b}))};
+  if(r.id==='na'&&r.kind==='region')o.bars=X5USA.map(b=>({...b}));
+  if(r.kind==='region'){const w=WAVES.find(x=>x.id===r.id);o.col=w.col;o.no=w.no;o.cc=w.cc;o.goTxt=w.goTxt;o.short=w.short}
+  else{const w=WS[r.id];o.col=w.col;o.cc=r.lab.includes('Phase 2')&&r.id==='iag'?'Integrations · hypercare Aug':{iag:'Identity Access Governance',mdg:'Master Data Governance',ariba:'Source-to-pay',qms:'Quality Management'}[r.id];
+   o.goTxt=r.go==null?'':(r.id==='qms'?(r.lab.includes('Phase 2')?'1 Jul 2027':'1 May 2027'):(r.id==='iag'?'1 Apr 2027':w.goTxt));o.short=r.lab.replace(' · Phase ',' P')}
+  return o})}
+function x5HTML(R){
+ const pc=x=>(x/X5N*100),PW=23;
+ const rows=R.filter(r=>!r.sec);
+ const mOf=wk=>MONTHS.findIndex(([m,s,n])=>wk>=s&&wk<s+n);
+ const golive=MONTHS.map(()=>[]);rows.forEach(r=>{if(r.go!=null)golive[mOf(r.go)].push(r)});
+ const cal=MONTHS.map(([m,s,n,y],i)=>{const g=golive[i];
+  const tags=(i===1?`<span class="p6tg hol" style="left:${(X5HOL-s)/n*100}%;width:${100/n}%"></span>`:'')+UPG.filter(([a])=>a>=s&&a<s+n).map(([a,b])=>`<span class="p6tg up" style="left:${(a-s)/n*100}%;width:${(b-a)/n*100}%"></span>`).join('');
+  return `<div class="p6m${g.length?' has':''}${i%2?' alt':''}" style="left:${pc(s)}%;width:${pc(n)}%">${tags}<div class="p6mn"><b>${m}</b>${y?`<small>${y}</small>`:''}</div><div class="p6gl">${g.map(r=>`<button class="p6chip" data-f="${r.kind}:${r.id}" style="--c:${r.col}" title="Go-live ${esc(r.lab)} · ${esc(r.goTxt)}"><em>${esc(r.goTxt.split(' ')[0])}</em>${esc(r.short)}</button>`).join('')}</div></div>`}).join('');
+ const grid=MONTHS.map(([m,s,n],i)=>`<i class="p6gr${i%2?' alt':''}" style="left:${pc(s)}%;width:${pc(n)}%"></i>`).join('')+UPG.map(([a,b])=>`<i class="p6up" style="left:${pc(a)}%;width:${pc(b-a)}%"></i>`).join('')+`<i class="p6hol" style="left:${pc(X5HOL)}%;width:${pc(1)}%"></i>`;
+ const piece=(b,s,e,lane,nl,first,last,lab,big)=>{const wpx=(e-s+1)*PW,nm=b.n||P5N[b.k],fs=big&&nl<2?5.7:5.5,fit=lab&&wpx>=nm.length*fs+(b.k==='run5'?28:14);
+  return `<div class="p6b${b.ge?' ge':''}${nl>1?' l2 ln'+lane:''}${first?' f':''}${last?' z':''}" data-k="${b.k}" title="${esc(nm+' · '+(b.t||monR(b.s,b.e)))}" style="left:${pc(s)}%;width:${pc(e-s+1)}%;--c:${b.c||P5C[b.k]};--t:${b.tc||P5T[b.k]}"><span>${fit?esc(nm):''}</span></div>`};
+ let ri=0;
+ const sec=t=>{const reg=t.startsWith('Regional');return `<div class="p6s ${reg?'p6sreg':'p6sws'}"><b>${esc(t)}</b><span>${reg?'5 waves on one S/4HANA Cloud tenant':'4 SAP workstreams · IAG and QMS run in two phases'}</span></div>`};
+ const body=R.map(r=>{
+  if(r.sec)return sec(r.sec);
+  ri++;const big=r.kind==='region';
+  const nl=r.bars.length?lanes(r.bars):1;r.bars.forEach(b=>b.ge=r.go!=null&&b.e+1===r.go);
+  const bars=r.bars.map(b=>{
+   if(b.s<X5HOL&&b.e>X5HOL){const a=X5HOL-b.s,c=b.e-X5HOL,bg=a>=c;return piece(b,b.s,X5HOL-1,b.lane,nl,1,0,bg,big)+piece(b,X5HOL+1,b.e,b.lane,nl,0,1,!bg,big)}
+   if(b.s===X5HOL&&b.e>X5HOL)return piece(b,X5HOL+1,b.e,b.lane,nl,1,1,1,big);
+   if(b.e===X5HOL&&b.s<X5HOL)return piece(b,b.s,X5HOL-1,b.lane,nl,1,1,1,big);
+   return piece(b,b.s,b.e,b.lane,nl,1,1,1,big)}).join('');
+  const star=r.go!=null?`<i class="p6go" style="left:${pc(r.go)}%" title="Go-live ${esc(r.goTxt)}">★</i>`:'';
+  return `<div class="p6r ${big?'p6big':'p6sm'}${r.id==='na'&&big?' p6usa-r':''}" data-id="${r.id}" data-kind="${r.kind}" style="--rc:${r.col};--i:${ri}"><button class="p6l" data-open="${r.id}"><span class="p6n">${big?`<em>${r.no}</em>`:'<em class="d"></em>'}<b>${esc(r.lab)}</b></span><small${r.id==='na'&&big?' class="itar"':''}>${esc(r.cc)}</small></button><div class="p6t">${bars}${star}</div></div>`}).join('');
+ return `<div class="p6"><div class="p6cal"><div class="p6c"><b>${rows.filter(r=>r.go!=null).length}</b><span>go-lives<br>Feb – Oct 2027</span></div><div class="p6ms">${cal}</div></div>
+ <div class="p6body"><div class="p6ov">${grid}</div>${body}</div></div>`}
+V.plan=()=>`<div class="wrap mpw p6w">
+ <div class="p6top"><h2>Plan on a page</h2><div class="mpf" id="mpf"><button class="mpc on" data-f="all">All</button><span class="mpg">Region</span>${WAVES.map(w=>`<button class="mpc" data-f="region:${w.id}">${esc(w.short)}</button>`).join('')}<span class="mpg">Workstream</span>${ALLWS.map(k=>`<button class="mpc" data-f="ws:${k}">${esc(WS[k].name)}</button>`).join('')}</div></div>
+ <div class="card mpcard p6card">${x5HTML(x5Rows())}</div>
+ <div class="p6foot"><div class="p6flow">${P5K.map((k,i)=>`<button class="p6pk" data-f="phase:${k}" style="--c:${P5C[k]};--t:${P5T[k]};--k:${i}">${P5N[k]}</button>`).join('')}</div>
+ <div class="p6usa"><b>USA + Southern deploys in 3 steps</b><i style="--c:#0B7F80">Pilot cutover</i><i style="--c:#0F9A92">Pilot</i><i style="--c:#14B8A6;--t:#06302F">PRD cutover</i></div>
+ <div class="p6key"><span><i class="k go">★</i>Go-live</span><span><i class="k up"></i>SAP upgrade window · no testing or cutover</span><span><i class="k hol"></i>Holiday week</span></div></div>
+ <div class="mpi p6i" id="mpi"></div></div>`;
+AFTER.plan=v=>{
+ const R=x5Rows().filter(r=>!r.sec),by=(id,k)=>R.find(r=>r.id===id&&r.kind===k);
+ const info=$('#mpi',v),root=v.querySelector('.p6w')||v;
+ const sum=r=>r.bars.map(b=>`${b.n||P5N[b.k]} ${b.t||monR(b.s,b.e)}`).join(' · ');
+ let cur='all';
+ const set=f=>{cur=f;
+  $$('#mpf .mpc',v).forEach(b=>b.classList.toggle('on',b.dataset.f===f));
+  $$('.p6pk',v).forEach(b=>b.classList.toggle('on',b.dataset.f===f));
+  const [kind,val]=f==='all'?['all','']:f.split(':');
+  $$('.p6r',v).forEach(r=>{const on=(kind==='region'||kind==='ws')?(r.dataset.id===val&&r.dataset.kind===kind):true;r.classList.toggle('dim',!on);r.classList.toggle('hot',(kind==='region'||kind==='ws')&&on)});
+  $$('.p6chip',v).forEach(c=>{const [ck,cv]=c.dataset.f.split(':');c.classList.toggle('dim',(kind==='region'||kind==='ws')&&!(ck===kind&&cv===val))});
+  $$('.p6b',v).forEach(b=>b.classList.toggle('dim',kind==='phase'&&b.dataset.k!==val));
+  root.classList.toggle('filt',kind!=='all');
+  if(kind==='all')info.innerHTML='';
+  else if(kind==='phase'){const p=P5D.find(x=>x.k===val);info.innerHTML=`<b>${p.n}</b><span>${p.d.map(esc).join(' · ')}</span><button class="btn2 sm" data-f="all">Show all</button>`}
+  else{const w=kind==='region'?WAVES.find(x=>x.id===val):WS[val];const r=by(val,kind);info.innerHTML=`<b>${esc(w.name)}</b><span>${esc((val==='qms'||val==='iag')?'Phase 1 and Phase 2 are both highlighted':sum(r))}</span><button class="btn2 sm" data-f="all">Show all</button><button class="btn2 pri sm" data-open="${val}">Open detailed plan</button>`}
+ };
+ root.addEventListener('click',e=>{const b=e.target.closest('#mpf .mpc,.p6pk,.p6chip,#mpi [data-f]');if(!b)return;const f=b.dataset.f;set(f===cur&&!b.classList.contains('mpc')?'all':f)});
+ set('all');
+};
 /* ---------- key-activity chart (blue bars, text in the chart, minimal legend) ---------- */
 function kchart(o){
  const N=o.to-o.from,pc=x=>((x-o.from)/N*100)+'%',pw=(a,b)=>((b-a)/N*100)+'%',PXW=o.W||1080,rh=o.rh||25;
@@ -3398,7 +3645,7 @@ function kchart(o){
    else if(r.star)cells=`<i class="kstar" style="left:${pc(r.s)}">★</i><span class="kout" style="left:calc(${pc(r.s)} + 16px)">${esc(r.txt||'')}</span>`;
    else cells=bar(r,(r.ind?' ind':'')+(r.pil?' pil':'')+(r.gh?' gh':''))+(r.go!=null?`<i class="kstar" style="left:${pc(r.go)}">★</i>`:'');
    return `<div class="kr" style="height:${r.h||rh}px"><div class="kl${r.list?' kll':''}">${r.list?`<ul>${r.list.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:esc(r.lab)}</div><div class="kt">${cells}</div></div>`}).join('')}</div></div>`).join('');
- return `<div class="kc needcmp ${o.cls||''}"><div class="kh"><div class="khl">${esc(o.corner||'')}</div><div class="khm">${hd}</div></div><div class="kbody">${body}<div class="kov">${lines}${bands}${gl}</div></div><div class="kleg"><span><i class="kstar2">★</i>Go-live</span>${o.rows.some(r=>r.gh)?`<span><i class="kgh2"></i>Activity within the phase window</span>`:''}${o.rows.some(r=>r.ind)?`<span><i class="kind2"></i>${esc(o.indTxt||'Indicative timing')}</span>`:''}<span><i class="ub2"></i>SAP upgrade window</span>${8>=o.from&&8<o.to?'<span><i class="hol2"></i>Holiday week</span>':''}${o.legExtra||''}</div></div>`}
+ return `<div class="kc needcmp ${o.cls||''}"><div class="kh"><div class="khl">${esc(o.corner||'')}</div><div class="khm">${hd}</div></div><div class="kbody">${body}<div class="kov">${lines}${bands}${gl}</div></div><div class="kleg"><span><i class="kstar2">★</i>Go-live</span>${o.rows.some(r=>r.gh)?`<span><i class="kgh2"></i>Activity within the phase window</span>`:''}<span><i class="ub2"></i>SAP upgrade window</span>${8>=o.from&&8<o.to?'<span><i class="hol2"></i>Holiday week</span>':''}${o.legExtra||''}</div></div>`}
 /* generic framework activities: placed inside each region's own phase windows */
 const FR={prep:[['Project charter',0,.4],['Kickoff alignment',0,.65],['Project kickoff',.3,.8],['Fit-to-Standard environment set-up',.55,1]],
  explore:[['Fit-to-Standard sessions',0,.5],['Delta design',.25,.75],['Integration and extensibility workshops',.2,.6],['Security workshops',.3,.65],['Testing workshop',.5,.75],['Backlog and sign-off (design documents)',.7,1]],
@@ -3471,7 +3718,7 @@ function wsPlan(w){const rows=wsKRows(w),from=Math.min(...rows.map(r=>r.s))-1,to
 const USD={"cc": [["1710", "Supply Technologies, LLC", 52], ["1760", "Southern Fasteners & Supply, LLC", 12], ["1770", "Supply Technologies Procurement Company, Inc", 1], ["1780", "Apollo Aerospace Components LLC", 4]], "pl": {"1710": [["1710", "HQ Cleveland", "Cleveland", "OH", [["IM", "2000"]], "", false], ["1711", "Del Rio", "Del Rio", "TX", [["Warehouse", "1001"]], "", false], ["1712", "Solon", "Solon", "OH", [["Warehouse", "1000"]], "Full WM", false], ["1713", "Allentown", "Allentown", "PA", [["Warehouse", "1000"]], "Full WM", false], ["1714", "Dublin", "Dublin", "VA", [["Warehouse", "1000"]], "Full WM", false], ["1715", "Auburn", "Auburn", "WA", [["Warehouse", "1000"]], "", false], ["1716", "Huntsville", "Madison", "AL", [["Warehouse", "1000"]], "Full WM", false], ["1717", "Minneapolis", "Minneapolis", "MN", [["Warehouse", "1000"]], "Full WM", false], ["1718", "Minneapolis P510", "Minneapolis", "MN", [["Warehouse", "1000"]], "Full WM", false], ["1719", "Minneapolis Pros", "Roseau", "MN", [["Warehouse", "1000"]], "Full WM", false], ["1721", "SPLK IOWA", "Spirit Lake", "IA", [["Warehouse", "1000"]], "IM", false], ["1756", "Poland Import", "Cleveland", "OH", [["IM", "2000"]], "IM", true], ["1758", "Monterrey Import", "Laredo", "TX", [["IM", "2000"]], "IM", true], ["1722", "Austin", "Austin", "TX", [["Warehouse", "1000"]], "Full WM", false], ["1723", "Santa Clara", "Santa Clara", "CA", [["Warehouse", "1000"]], "", false], ["1724", "Singapore Virtual (Austin B22)", "Austin", "TX", [["Warehouse", "1000"]], "", false], ["1725", "Phoenix", "Phoenix", "AZ", [["Warehouse", "1000"]], "", false], ["1726", "Atlanta", "Suwanee", "GA", [["Warehouse", "1000"]], "", false], ["1777", "Atlanta B", "Suwanee", "GA", [["Warehouse", "1000"], ["Consignment-WM", "1300"]], "", false], ["1727", "Carol Stream", "Carol Stream", "IL", [["Warehouse", "1000"]], "Full WM", false], ["1728", "Pittsburgh", "Oakdale", "PA", [["Warehouse", "1000"]], "", false], ["1729", "Lenexa", "Lenexa", "KS", [["Warehouse", "1000"]], "", false], ["1731", "Berea", "Berea", "KY", [["Warehouse", "1000"]], "", false], ["1732", "Charlotte", "Charlotte", "NC", [["Warehouse", "1000"]], "Full WM", false], ["1733", "Gilmantown", "Gilmanton", "NH", [["Warehouse", "1000"]], "", false], ["1734", "Rochester", "Rochester", "NY", [["Warehouse", "1000"]], "", false], ["1735", "Dayton", "Dayton", "OH", [["Warehouse", "1000"]], "", false], ["1778", "NADC Dayton", "Dayton", "OH", [["Warehouse", "1000"], ["Consignment-WM", "1300"]], "", false], ["1736", "Erie", "Erie", "PA", [["Warehouse", "1000"]], "", false], ["1779", "Erie B", "Erie", "PA", [["Warehouse", "1000"], ["Consignment-WM", "1300"]], "", false], ["1737", "Greenville", "Greenville", "SC", [["Warehouse", "1000"]], "", false], ["1738", "Orangeburg", "Orangeburg", "SC", [["Warehouse", "1000"]], "Full WM", false], ["1739", "Memphis", "Memphis", "TN", [["Warehouse", "1000"]], "Full WM", false], ["1793", "Memphis B", "Memphis", "TN", [["Warehouse", "1000"], ["Consignment-WM", "1300"]], "", false], ["1741", "El Paso", "El Paso", "TX", [["Warehouse", "1000"]], "", false], ["1742", "Blair", "Blair", "WI", [["Warehouse", "1000"]], "", false], ["1743", "Sulligent", "Sulligent", "AL", [["Warehouse", "1000"]], "", false], ["1744", "Stuttgart", "Stuttgart", "AR", [["Warehouse", "1000"]], "Full WM", false], ["1745", "St Pauls", "St Pauls", "NC", [["Warehouse", "1000"]], "", false], ["1746", "Tulsa", "Tulsa", "OK", [["Warehouse", "1000"]], "", false], ["1747", "Pine Bluff", "Pine Bluff", "AR", [["Warehouse", "1000"]], "", false], ["1754", "Berea B", "Berea", "KY", [["Warehouse", "1000"]], "", false], ["1755", "Greenville B", "Greenville", "SC", [["Warehouse", "1000"]], "", false], ["1759", "Nuevo Laredo", "Nuevo Laredo", "Tamaulipas", [["Warehouse", "1000"]], "", false], ["1776", "Reynosa", "Reynosa", "Tamaulipas", [["Warehouse", "1000"]], "", false], ["1775", "Allentown B", "Allentown", "PA", [["Warehouse", "1000"]], "", false], ["1752", "Huntsville B", "Madison", "AL", [["Warehouse", "1000"]], "", false], ["1748", "Belfast Import", "Cleveland", "OH", [["IM", "2000"]], "IM", true], ["1749", "Glasgow Import", "Cleveland", "OH", [["IM", "2000"]], "IM", true], ["1751", "Shanghai Import", "Cleveland", "OH", [["IM", "2000"]], "IM", true], ["1753", "Minneapolis Pros B", "Roseau", "MN", [["Warehouse", "1000"]], "", false], ["1757", "Cork Import", "Cleveland", "OH", [["IM", "2000"]], "IM", true]], "1760": [["1760", "HQ Southern Fasteners", "Winston Salem", "NC", [["IM", "2000"]], "", false], ["1761", "Montgomery", "Montgomery", "AL", [["Warehouse", "1000"]], "", false], ["1762", "Anaheim", "Anaheim", "CA", [["Warehouse", "1000"]], "", false], ["1763", "Orlando", "Orlando", "FL", [["Warehouse", "1000"]], "", false], ["1764", "Suwanee", "Suwanee", "GA", [["Warehouse", "1000"]], "", false], ["1765", "D'Iberville", "D'Iberville", "MS", [["Warehouse", "1000"]], "", false], ["1766", "Winston Salem", "Winston Salem", "NC", [["Warehouse", "1000"]], "", false], ["1767", "Greenville", "Greenville", "SC", [["Warehouse", "1000"]], "", false], ["1768", "New Johnsonville", "New Johnsonville", "TN", [["Warehouse", "1000"]], "", false], ["1769", "Houston", "Houston", "TX", [["Warehouse", "1000"]], "", false], ["1773", "Richmond", "Richmond", "VA", [["Warehouse", "1000"]], "", false], ["1774", "Parkersburg", "Parkersburg", "WV", [["Warehouse", "1000"]], "", false]], "1770": [["1771", "ST Procurement Co", "Cleveland", "OH", [["Warehouse", "1000"]], "", false]], "1780": [["1780", "HQ Apollo Carol Stream", "Carol Stream", "IL", [["IM", "2000"]], "", false], ["1781", "Apollo Carol Stream", "Carol Stream", "IL", [["Warehouse", "1000"]], "Full WM", false], ["1782", "Apollo Bensalem", "Bensalem", "PA", [["Warehouse", "1000"]], "", false], ["1783", "CNB Moonachie", "Carol Stream", "IL", [["Warehouse", "1001"]], "", false]]}, "int": [["Rocket EDI Platform", "Inbound / Outbound", "L", "2", "Exchange of EDI documents via central EDI hub EDI Provider required to provide standard interface to SAP Recommend usage of EDI as a service provider that is certified with SAP", true, true, "All"], ["HighRadius", "Inbound / Outbound", "L", "1", "Managing collections and AR process automation for customer receivables", true, true, "All"], ["UKG HCM", "Inbound / Outbound", "M", "1", "Summary level financial data and necessary master data Name confirmed UKG Ready or UKG Pro", true, true, "All"], ["Longview FPA", "Outbound", "M", "1", "Download of finance information periodically", true, true, "All"], ["Dynamics 365 CRM", "Inbound / Outbound", "L", "1", "Customer master updates from 365 to SAP -SAP System of Record for Customer Master -CRM updates/changes only", true, true, "All"], ["Sales Orders / replenishment intake", "Inbound", "L", "1", "Capturing sales orders and replenishment orders via API See meeting minutes from 15Apr2024 for some additional details", true, true, "All"], ["Bank Upload", "Inbound", "L", "1", "Bank data Need to determine if MBC is required", true, true, "All"], ["Concur", "Inbound", "S", "1", "Standard Concur Interface Standard or Professional License? - Joe Andrews to find out Payments to employees will be made out of S4H", true, true, "All"], ["Datawarehouse", "Outbound", "M", "3", "Expose standard SAP oDATA services for consumption in 3rd party warehouse See meeting minutes from 15Apr2024 for some additional details", true, true, "All"], ["OnPay", "Outbound", "M", "1", "ACH, Check This application will be going away, currently is only used in the US & UK, but will be replaced by the S4 functionality Will need an INTERIM process to support US & UK entities until all are in the same system", false, true, "All"], ["Exchange Rates", "Inbound", "M", "to be provided", "multiple banks are used - loaded as daily rate only Brenda to provide list of banks and sample file(s)", true, true, "All"], ["Voice Picking", "Inbound / Outbound", "L", "1", "Pick confirmation via voice activities", false, false, ""], ["Transportation Management System", "Outbound", "M", "5", "Transfer of delivery data from SAP to TMS. As of 18-Apr: 5 interfaces (does not include EUR & APAC)", false, false, ""], ["3PL", "Inbound / Outbound", "M", "3", "Inventory update, delivery request, delivery confirmation", false, false, "1 branch"], ["IBP: Demand Planning", "Inbound / Outbound", "H", "1", "My Supply Chain", true, false, "All"], ["Ariba Commerce/Business Network", "Inbound / Outbound", "L", "1", "Collaboration portal for POs", false, false, ""], ["EasyLabel (Tharo)", "Inbound / Outbound", "L", "1", "Customer labels", true, false, "All"]], "gsi": [["Finance", [["J58", "Accounting and Financial Close"], ["J60", "Accounts Payable"], ["J59", "Accounts Receivable"], ["J77", "Advanced Bank Account Management"], ["J78", "Advanced Cash Operations"], ["J62", "Asset Accounting"], ["6VB", "Asset Accounting – Additional Depreciation Keys for Local GAAPs"], ["1GB", "Asset Accounting – Group Ledger IFRS"], ["33F", "Asset Accounting – Group Ledger US GAAP"], ["BFH", "Asset Under Construction"], ["1GF", "Asset Under Construction – Group Ledger IFRS"], ["33G", "Asset Under Construction – Group Ledger US GAAP"], ["2LH", "Automated Invoice Settlement"], ["1S4", "Automatic Market Rates Management"], ["1EG", "Bank Integration with File Interface"], ["16R", "Bank Integration with SAP Multi-Bank Connectivity"], ["BFB", "Basic Cash Operations"], ["BD6", "Basic Credit Management"], ["7MJ", "Basic Payment Management"], ["5RP", "Business Abroad"], ["2U3", "Classification for Customs Tariff Number and Commodity Code"], ["BFC", "Collections and Dispute Management"], ["1J2", "Compliance Formats – Support Preparation"], ["19M", "Direct Debit"], ["5XU", "Document and Reporting Compliance"], ["1WC", "Embargo Control"], ["3F0", "Event-Based Production Cost Posting"], ["1HB", "Financial Plan Data Upload from File"], ["2FM", "Financial Planning and Analysis"], ["1GI", "General Ledger Allocation Cycle"], ["5W2", "Group Valuation"], ["2MB", "Integration of Payment Advice with Buyers and Suppliers"], ["1GP", "Intercompany Financial Posting"], ["40Y", "Intercompany Reconciliation Process"], ["BEJ", "Inventory Valuation for Year-End Closing"], ["1W8", "Legal Control"], ["1JT", "Lockbox"], ["1ZT", "Managing Material Price Changes and Inventory Values"], ["J55", "Margin Analysis"], ["2V7", "Monitoring of Goods and Invoice Receipts"], ["J54", "Overhead Cost Accounting"], ["BNA", "Period-End Closing – Projects"], ["2FD", "Predictive Accounting for Sales Orders"], ["1NT", "Project Control – Finance"], ["2PD", "Provisioning of Overdue Receivables"], ["2VB", "Purchase Order Accruals"], ["2QY", "SAP Fiori Analytical Apps for Asset Accounting in Finance"], ["2JB", "SAP Fiori Analytical Apps for Financial Accounting"], ["BGC", "SAP Fiori Analytical Apps for G/L Accounting in Finance"], ["BEG", "Standard Cost Calculation"], ["1M1", "Travel Expense Processing with SAP Concur"], ["2QL", "Universal Allocation"], ["5Z2", "VAT Tax Calculation and Reporting for Czech Republic"]]], ["Supply Chain", [["1JW", "Advanced Available-to-Promise Processing"], ["5HP", "Advanced Intercompany Stock Transfer"], ["2LH", "Automated Invoice Settlement"], ["J82", "Automated Purchase-to-Pay with SAP Ariba Commerce Automation"], ["2LN", "Basic Available-to-Promise Processing"], ["BLF", "Batch Management"], ["2TW", "Complementary Procurement Functions"], ["BMC", "Core Inventory Management"], ["2TX", "Direct Procurement with Inbound Delivery"], ["6W4", "Freight Settlement"], ["4MM", "Handling Unit Management"], ["5WI", "Intra-Company Returns Stock Transfers"], ["1ZQ", "Logistics with Third-Party Warehouse Management"], ["6W2", "Manual Transportation Planning"], ["63V", "Mobile RF Devices in Warehousing"], ["63W", "Mobile RF Devices in Warehousing with Production Integration"], ["63X", "Mobile RF Devices in Warehousing with Quality Management"], ["4LU", "Physical Inventory – Cycle Counting"], ["BML", "Physical Inventory – Inventory Count and Adjustment"], ["J45", "Procurement of Direct Materials"], ["2F9", "Quality Management for Complaints Against Suppliers"], ["2FA", "Quality Management for Complaints from Customers"], ["1FM", "Quality Management in Procurement"], ["1MP", "Quality Management in Sales"], ["1MR", "Quality Management in Stock Handling"], ["3M0", "Quality Management in Warehousing"], ["4A2", "Replenishment in Warehousing"], ["BMK", "Return to Supplier"], ["BME", "Stock Transfer with Delivery"], ["BMH", "Stock Transfer Without Delivery"], ["2LG", "Supplier Consignment"], ["6W3", "Transportation Execution"], ["3BT", "Warehouse Ad Hoc Goods Issue"], ["6NI", "Warehouse Advanced Production Integration"], ["3BR", "Warehouse Inbound Processing"], ["5HN", "Warehouse Inbound Processing with Synchronous Goods Receipt"], ["5OK", "Warehouse Internal Inspections"], ["3BW", "Warehouse Internal Repacking"], ["3VT", "Warehouse Kanban Supply into Production"], ["3BS", "Warehouse Outbound Processing"], ["3BX", "Warehouse Physical Inventory"], ["3BU", "Warehouse Posting Changes"], ["3DV", "Warehouse Production Integration"], ["5HO", "Warehouse Production Integration with Synchronous Goods Receipt"], ["6NH", "Wave Management in Warehousing"]]], ["Sales", [["1EZ", "Credit Memo Processing"], ["1IU", "Customer Consignment"], ["BKP", "Customer Returns"], ["5CX", "Customer Returns for Sales Kits"], ["1F1", "Debit Memo Processing"], ["1MI", "Delivery Processing Without Order Reference"], ["1Z6", "External Billing"], ["BKA", "Free Goods Processing"], ["BDA", "Free of Charge Delivery"], ["2EL", "Integration of Sales with External Buyers"], ["BKL", "Invoice Correction Process with Credit Memo"], ["BDQ", "Invoice Correction Process with Debit Memo"], ["BDD", "Lean Customer Returns"], ["1ZQ", "Logistics with Third-Party Warehouse Management"], ["1MC", "Omnichannel Convergent Billing"], ["1O0", "Planning Apps for Sales"], ["BDW", "Returnables Processing"], ["2EQ", "Sale of Services"], ["I9I", "Sales Contract Management"], ["1IQ", "Sales Inquiry"], ["BDN", "Sales of Non-Stock Item with Order-Specific Procurement"], ["BDH", "Sales Order Entry with One-Time Customer"], ["BKK", "Sales Order Fulfillment Monitoring and Operations"], ["2ET", "Sales Order Processing for Non-Stock Material"], ["31Q", "Sales Order Processing for Sales Kits"], ["BKJ", "Sales Order Processing with Customer Down Payment"], ["BKZ", "Sales Order Processing with Invoice List and Collective Billing"], ["BD3", "Sales Processing using Third-Party with Shipping Notification"], ["BDK", "Sales Processing Using Third-Party Without Shipping Notification"], ["BDG", "Sales Quotation"], ["3NR", "Sales Scheduling Agreements"], ["1BS", "SAP Fiori Analytical Apps for Sales"], ["BD9", "Sell from Stock"]]], ["Sourcing and Procurement", [["5HP", "Advanced Intercompany Stock Transfer"], ["2LH", "Automated Invoice Settlement"], ["J82", "Automated Purchase-to-Pay with SAP Ariba Commerce Automation"], ["BLF", "Batch Management"], ["2TW", "Complementary Procurement Functions"], ["BNX", "Consumable Purchasing"], ["2R3", "Cross-Company Purchasing Organization"], ["2TX", "Direct Procurement with Inbound Delivery"], ["22K", "External Workforce Procurement via SAP Fieldglass"], ["2EJ", "Integration of Procurement with External Suppliers"], ["1ZQ", "Logistics with Third-Party Warehouse Management"], ["J45", "Procurement of Direct Materials"], ["22Z", "Procurement of Services"], ["BMD", "Purchase Contract"], ["1JI", "Real-Time Reporting and Monitoring for Procurement"], ["1XF", "Request for Price"], ["18J", "Requisitioning"], ["2NY", "Scheduling Agreement for Consignment Procurement"], ["2NX", "Scheduling Agreement for Subcontracting Procurement"], ["BMR", "Scheduling Agreements in Procurement"], ["BMY", "Subcontracting"], ["19E", "Supplier Classification and Segmentation"], ["2LG", "Supplier Consignment"], ["SL4", "Supplier Evaluation and Performance Monitoring"], ["5I2", "Supply Chain Automation with SAP Business Network"]]], ["Manufacturing", [["BLF", "Batch Management"], ["BJ5", "Make-to-Stock Production – Discrete Manufacturing"], ["4B4", "Material Replenishment with Kanban – Stock Transfer"], ["J44", "Material Requirements Planning"], ["2QN", "Nonconformance Management"], ["2F9", "Quality Management for Complaints Against Suppliers"], ["2FA", "Quality Management for Complaints from Customers"], ["1E1", "Quality Management in Discrete and Process Manufacturing"], ["1FM", "Quality Management in Procurement"], ["1MP", "Quality Management in Sales"], ["2QP", "Quality Management of Internal Problems"], ["2V0", "SAP Fiori Analytical Apps for Quality Management"], ["BMY", "Subcontracting"], ["5I2", "Supply Chain Automation with SAP Business Network"]]], ["Database and Data Management", [["53M", "ABAP Core Data Services Extraction for SAP Data Intelligence"], ["53L", "ABAP Core Data Services Extraction for SAP Datasphere"], ["6N4", "ABAP Core Data Services Extraction for SAP HANA"], ["35D", "CDS-Based Extraction with SAP S/4HANA Cloud Public Edition"], ["BH3", "Data Migration to SAP S/4HANA from SAP"], ["2Q2", "Data Migration to SAP S/4HANA from Staging"], ["1YB", "Import Connection Setup with SAP Analytics Cloud"], ["1KA", "Information Lifecycle Management"], ["1RO", "Integration of Core Master Data"], ["1RK", "Mass Load and Mass Maintenance for Business Partner"], ["7MI", "Mass Load and Mass Maintenance for Business Partners"], ["1RM", "Mass Load and Mass Maintenance for Product"], ["1NJ", "Responsibility Management"], ["1FD", "Workforce Enablement"]]], ["Other", [["1GA", "Accounting and Financial Close – Group Ledger IFRS", "Ledger Scenarios"], ["2VA", "Accounting and Financial Close – Group Ledger US GAAP", "Ledger Scenarios"], ["2QU", "Analytics – Purchase Order Visibility and Procurement Spend", "No LoB Assignment"], ["64F", "Bill of Material Management", "R&D / Engineering"], ["1NN", "Business Event Handling", "Application Platform and Infrastructure"], ["5W2", "Group Valuation", "Ledger Scenarios"], ["22P", "Manage Documents", "R&D / Engineering"], ["1LQ", "Output Management", "IT Management"], ["64E", "Product Change Management with Change Records", "R&D / Engineering"], ["35F", "Project Control – Capital Projects", "R&D / Engineering"], ["1NT", "Project Control – Finance", "R&D / Engineering"], ["1NJ", "Responsibility Management", "Application Platform and Infrastructure"], ["BGG", "SAP Fiori Analytical Apps for Inventory and Warehouse Management", "No LoB Assignment"], ["1FD", "Workforce Enablement", "Human Resources"]]]], "flags": {"lic": ["1JW", "5XU", "BFC", "J77", "J78"], "ngsi": ["1GI", "2JB", "2QU", "6VB", "BGC", "BGG"]}, "users": [["Other USA", 507], ["Southern", 93], ["Apollo USA", 18]]};
 const U={v:'hub',sys:1,ifc:0,gsi:0,gp:0,cc:null,en:0,enT:0,pv:0};
 const UKEYS=['str','usr','sys','ifc','gsi','arc'];
-const UT={str:['🏭','USA + Southern structure','4 company codes · 69 plants · storage locations'],usr:['👥','Users','618 users in three groups · where the plants are'],sys:['🔌','Systems & architecture','11 systems on MDS today · S/4HANA through SAP BTP after go-live'],ifc:['🔀','Interfaces','17 interfaces · 11 integrated with MDS today'],gsi:['✅','GSI scope items','198 scope items activated in the Supply Technologies tenant'],arc:['🏗️','Architecture & DevOps','One tenant, one method, one tool chain']};
+const UT={str:['🏭','USA + Southern structure','4 company codes · 69 plants · storage locations'],usr:['👥','Users','618 users in three groups · where the plants are'],sys:['🔌','Systems & architecture','11 systems on MDS today · S/4HANA through SAP BTP after go-live'],ifc:['🔀','Interfaces','17 interfaces · 11 integrated with MDS today'],gsi:['✅','GSI scope items','170 to roll out · the same set as every region'],arc:['🏗️','Architecture & DevOps','One tenant, one method, one tool chain']};
 const UCOL={'1710':'#1D5F9A','1760':'#0F8F8F','1770':'#B7791F','1780':'#7E57C2'};
 const GCOL=['#1D5F9A','#0F8F8F','#F28C28','#7E57C2','#C2527A','#5C9BD4','#8A9BAE'];
 const nPl=c=>USD.pl[c].length,nSl=c=>USD.pl[c].reduce((a,p)=>a+p[4].length,0),totPl=()=>USD.cc.reduce((a,c)=>a+nPl(c[0]),0);
@@ -3493,13 +3740,13 @@ const dirK=d=>d.includes('/')?'both':d.startsWith('In')?'in':'out';
 function uBar(i){const prev=UKEYS[(i+UKEYS.length-1)%UKEYS.length],next=UKEYS[(i+1)%UKEYS.length];return `<div class="ubar"><button class="btn2 sm" data-u="hub">← All tiles</button><h3>${UT[UKEYS[i]][0]} ${UT[UKEYS[i]][1]}</h3><span class="usp"></span><button class="btn2 sm" data-u="v:${prev}">‹ ${UT[prev][1]}</button><button class="btn2 sm pri" data-u="v:${next}">${UT[next][1]} ›</button></div>`}
 /* ---------- hub ---------- */
 function uHub(){
- const k=[['👥','618','users'],['🏢','4','company codes'],['🏭',String(totPl()),'plants'],['🔀',String(USD.int.length),'interfaces · '+USD.int.filter(x=>x[6]).length+' on MDS today'],['✅','198','GSI scope items']];
+ const k=[['👥','618','users'],['🏢','4','company codes'],['🏭',String(totPl()),'plants'],['🔀',String(USD.int.length),'interfaces · '+USD.int.filter(x=>x[6]).length+' on MDS today'],['✅','170','GSI scope items to roll out']];
  const art={
   str:`<svg viewBox="0 0 140 80"><rect x="55" y="4" width="30" height="14" rx="4" fill="#0D2E4A"/><path d="M70 18v8M22 26h96M22 26v8M54 26v8M86 26v8M118 26v8" stroke="#8A9BAE" stroke-width="2" fill="none"/>${['#1D5F9A','#0F8F8F','#B7791F','#7E57C2'].map((c,i)=>`<rect x="${10+i*32}" y="34" width="24" height="12" rx="3" fill="${c}"/><path d="M${22+i*32} 46v8" stroke="#8A9BAE" stroke-width="2"/><rect class="ua1" x="${8+i*32}" y="54" width="28" height="9" rx="3" fill="${c}" opacity=".45"/><rect x="${11+i*32}" y="67" width="22" height="7" rx="2" fill="${c}" opacity=".25"/>`).join('')}</svg>`,
   usr:(()=>{const cnt={};USD.cc.forEach(([c])=>USD.pl[c].forEach(p=>{cnt[p[3]]=(cnt[p[3]]||0)+1}));const mx=Math.max(...Object.values(cnt));return `<svg viewBox="0 0 140 80">${Object.entries(TILE).map(([k,[r,c]],i)=>{const n=cnt[k]||0;return `<rect class="ua1" style="animation-delay:${i*12}ms" x="${2+c*12.4}" y="${2+r*9.6}" width="10.6" height="8" rx="2" fill="${n?`color-mix(in srgb,#1D5F9A ${Math.round(35+65*n/mx)}%,#E4EEF8)`:'#E3E9F0'}"/>`}).join('')}</svg>`})(),
   sys:`<svg viewBox="0 0 140 80"><rect x="40" y="4" width="60" height="16" rx="4" fill="#0D2E4A"/><text x="70" y="15" text-anchor="middle" font-size="8" font-weight="800" fill="#fff">S/4HANA</text><rect x="14" y="30" width="112" height="20" rx="6" fill="none" stroke="#5C9BD4" stroke-dasharray="3 3"/><rect x="34" y="34" width="72" height="12" rx="3" fill="#FF9933"/><text x="70" y="43" text-anchor="middle" font-size="7" font-weight="800" fill="#0D2E4A">Integration Suite</text><path d="M70 20v14" stroke="#FF9933" stroke-width="2.5"/>${[0,1,2,3,4,5].map(i=>`<path d="M${18+i*21} 66V50" stroke="#5C9BD4" stroke-width="1.5" stroke-dasharray="3 3" class="uflow"/><circle cx="${18+i*21}" cy="70" r="5" fill="#5C9BD4"/>`).join('')}</svg>`,
   ifc:`<svg viewBox="0 0 140 80"><g stroke-width="3" fill="none" stroke-dasharray="6 5" class="uflow"><path d="M10 18h100" stroke="#1D5F9A"/><path d="M130 40H30" stroke="#F28C28"/><path d="M10 62h100" stroke="#0F8F8F"/></g><path d="M108 11l12 7-12 7z" fill="#1D5F9A"/><path d="M32 33l-12 7 12 7z" fill="#F28C28"/><path d="M108 55l12 7-12 7z" fill="#0F8F8F"/></svg>`,
-  gsi:`<svg viewBox="0 0 140 80"><g transform="translate(70 40) rotate(-90)" fill="none" stroke-width="13"><circle r="26" stroke="#1D5F9A" stroke-dasharray="44 164"/><circle r="26" stroke="#0F8F8F" stroke-dasharray="37 164" stroke-dashoffset="-44"/><circle r="26" stroke="#F28C28" stroke-dasharray="27 164" stroke-dashoffset="-81"/><circle r="26" stroke="#7E57C2" stroke-dasharray="21 164" stroke-dashoffset="-108"/><circle r="26" stroke="#8A9BAE" stroke-dasharray="35 164" stroke-dashoffset="-129"/></g><text x="70" y="45" text-anchor="middle" font-size="14" font-weight="800" fill="currentColor">198</text></svg>`,
+  gsi:`<svg viewBox="0 0 140 80"><g transform="translate(70 40) rotate(-90)" fill="none" stroke-width="13"><circle r="26" stroke="#1D5F9A" stroke-dasharray="44 164"/><circle r="26" stroke="#0F8F8F" stroke-dasharray="37 164" stroke-dashoffset="-44"/><circle r="26" stroke="#F28C28" stroke-dasharray="27 164" stroke-dashoffset="-81"/><circle r="26" stroke="#7E57C2" stroke-dasharray="21 164" stroke-dashoffset="-108"/><circle r="26" stroke="#8A9BAE" stroke-dasharray="35 164" stroke-dashoffset="-129"/></g><text x="70" y="45" text-anchor="middle" font-size="14" font-weight="800" fill="currentColor">170</text></svg>`,
   arc:`<svg viewBox="0 0 140 80"><rect x="8" y="10" width="34" height="22" rx="5" fill="#5C9BD4"/><rect x="53" y="10" width="34" height="22" rx="5" fill="#1D5F9A"/><rect x="98" y="10" width="34" height="22" rx="5" fill="#0F8F8F"/><g stroke="#FF9933" stroke-width="2.5" stroke-dasharray="4 3" class="uflow"><path d="M42 21h11"/><path d="M87 21h11"/></g><rect x="8" y="48" width="124" height="22" rx="6" fill="#0D2E4A"/><text x="70" y="63" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">One tenant · one method</text></svg>`};
  return `<div class="uhub"><div class="ukpi">${k.map((x,i)=>`<div style="--k:${i}"><span>${x[0]}</span><b>${x[1]}</b><small>${x[2]}</small></div>`).join('')}</div>
  <div class="utiles">${UKEYS.map((key,i)=>`<button class="utile" style="--k:${i}" data-u="v:${key}"><div class="uart">${art[key]}</div><b>${UT[key][1]}</b><small>${UT[key][2]}</small><i>Open ›</i></button>`).join('')}</div></div>`}
@@ -3583,15 +3830,17 @@ function uIfc(){
   <div class="ulegend">⇄ both ways · ⬇ inbound · ⬆ outbound · S, M, L, H = interface size · MDS = integrated with MDS today</div></div></div>`}
 /* ---------- 5. GSI ---------- */
 function uGsi(){
- const G=USD.gsi,tot=G.reduce((a,g)=>a+g[1].length,0),LIC=USD.flags.lic,NG=USD.flags.ngsi;let a0=0;const R=92;
+ /* Ved (14 Dec 17:42): 170 GSI scope items roll out = the 198 activated scenario lines in the GSI BOM, de-duplicated (176 IDs), minus the 6 not available in GSI */
+ const NG=USD.flags.ngsi,seen=new Set();
+ const G=USD.gsi.map(g=>[g[0],g[1].filter(x=>!NG.includes(x[0])&&!seen.has(x[0])&&seen.add(x[0]))]);
+ const tot=G.reduce((a,g)=>a+g[1].length,0);let a0=0;const R=92;
  const segs=G.map((g,i)=>{const len=g[1].length/tot*2*Math.PI*R;const s=`<circle r="${R}" fill="none" stroke="${GCOL[i]}" stroke-width="${i===U.gsi?44:34}" stroke-dasharray="${len-2} ${2*Math.PI*R}" stroke-dashoffset="${-a0}" data-u="gsi:${i}" class="useg"/>`;a0+=len;return s}).join('');
  const g=G[U.gsi],per=18,pages=Math.ceil(g[1].length/per),pg=Math.min(U.gp,pages-1),items=g[1].slice(pg*per,pg*per+per);
- const ids=new Set(G.flatMap(x=>x[1].map(y=>y[0]))).size;
- return `${uBar(4)}<div class="ubody ugsi"><div class="udon"><svg viewBox="-130 -130 260 260"><g transform="rotate(-90)">${segs}</g><text y="-2" text-anchor="middle" font-size="44" font-weight="800" fill="currentColor">${tot}</text><text y="26" text-anchor="middle" font-size="14" fill="currentColor" opacity=".7">scope items in ST</text></svg>
+ return `${uBar(4)}<div class="ubody ugsi"><div class="udon"><svg viewBox="-130 -130 260 260"><g transform="rotate(-90)">${segs}</g><text y="-2" text-anchor="middle" font-size="44" font-weight="800" fill="currentColor">${tot}</text><text y="26" text-anchor="middle" font-size="14" fill="currentColor" opacity=".7">GSI to roll out</text></svg>
  <div class="ukey">${G.map((x,i)=>`<button class="${i===U.gsi?'on':''}" data-u="gsi:${i}"><i style="background:${GCOL[i]}"></i>${esc(x[0])}<b>${x[1].length}</b></button>`).join('')}</div></div>
  <div class="ugl"><div class="uglh"><h4 style="color:${GCOL[U.gsi]}">${esc(g[0])} · ${g[1].length} scope items</h4><span class="usp"></span>${pages>1?`<button class="btn2 sm" data-u="gp:${pg-1}" ${pg?'':'disabled'}>‹</button><span class="upg">${pg+1} / ${pages}</span><button class="btn2 sm" data-u="gp:${pg+1}" ${pg<pages-1?'':'disabled'}>›</button>`:''}</div>
- <div class="ugitems">${items.map(x=>`<div class="${LIC.includes(x[0])?'lic':''}${NG.includes(x[0])?' ng':''}"><em>${esc(x[0])}${LIC.includes(x[0])?' <i>licensed</i>':''}${NG.includes(x[0])?' <i class="n">not in GSI</i>':''}</em><span>${esc(x[1])}</span>${x[2]?`<small>${esc(x[2])}</small>`:''}</div>`).join('')}</div>
- <div class="unote">${tot} scope items activated in the Supply Technologies tenant. Some IDs appear under more than one scenario, so there are ${ids} distinct IDs. ${LIC.length} need a licence; ${NG.length} are activated but not available in GSI.</div></div></div>`}
+ <div class="ugitems">${items.map(x=>`<div><em>${esc(x[0])}</em><span>${esc(x[1])}</span>${x[2]?`<small>${esc(x[2])}</small>`:''}</div>`).join('')}</div>
+ <div class="unote">${tot} GSI scope items roll out, the same set in every region. Each scope item is listed once.</div></div></div>`}
 /* ---------- 6. architecture and DevOps ---------- */
 function uArc(){
  const R=[['Toronto','live'],['Guadalajara','live'],['Central Europe',''],['Monterrey',''],['Asia',''],['UK + Dundalk',''],['USA + Southern','us']];
@@ -3637,34 +3886,59 @@ function rgantt(o){
 /* week helpers on the plan's W grid (W1 = days 1-7, W4 = day 22 to month end) */
 const wS=(y,m,k)=>Date.UTC(y,m,1+7*(k-1)),wE=(y,m,k)=>k<4?Date.UTC(y,m,1+7*k):Date.UTC(y,m+1,1);
 const wR=(m,a,b,m2)=>({s:wS(2027,m,a),e:wE(2027,m2==null?m:m2,b)});
-const wLab=(m,a,b,m2)=>m2==null||m2===m?(a===1&&b===4?MS3[m]:`${MS3[m]} W${a}${b!==a?'–W'+b:''}`):`${MS3[m]}${a!==1?' W'+a:''} – ${MS3[m2]}${b!==4?' W'+b:''}`;
+const wLab=(m,a,b,m2)=>m2==null||m2===m?`${MS3[m]} W${a}${b!==a?'–W'+b:''}`:`${MS3[m]} W${a} – ${MS3[m2]} W${b}`;
 const WB=(m,a,b,m2)=>({...wR(m,a,b,m2),txt:wLab(m,a,b,m2)});
 /* USA: phase windows from the USA plan; activities exactly as Arpith listed them */
-const UPH=[{lab:'Prepare',...wR(0,1,4,1),c:'#A9C4DF',t:'#0D2E4A'},{lab:'Explore',...wR(1,1,4,2),c:'#5C9BD4'},{lab:'Realize',...wR(3,1,4,5),c:'#1D5F9A'},{lab:'Pilot cutover',...wR(6,1,4),c:'#0B7F80'},{lab:'Pilot',...wR(7,1,4),c:'#0F9A92'},{lab:'PRD cutover',...wR(8,1,4),c:'#14B8A6'},{lab:'Hypercare',...wR(9,1,4),c:'#F28C28',t:'#0D2E4A'}];
+const UPH=[{lab:'Prepare',...wR(0,1,4),c:'#A9C4DF',t:'#0D2E4A'},{lab:'Explore',...wR(1,1,4,2),c:'#5C9BD4'},{lab:'Realize',...wR(3,1,4,5),c:'#1D5F9A'},{lab:'Pilot cutover',...wR(6,1,4),c:'#0B7F80'},{lab:'Pilot',...wR(7,1,4),c:'#0F9A92'},{lab:'PRD cutover',...wR(8,1,4),c:'#14B8A6'},{lab:'Hypercare',...wR(9,1,4),c:'#F28C28',t:'#0D2E4A'}];
 const UOCM=[
- {p:'Prepare',w:'Jan – Feb 2027',t:'Strategy & stakeholders',a:['USA OCM strategy','Stakeholder analysis across the 4 company codes','Communication plan'],...wR(0,1,4)},
+ {p:'Prepare',w:'Jan 2027',t:'Strategy & stakeholders',a:['USA OCM strategy','Stakeholder analysis across the 4 company codes','Communication plan'],...wR(0,1,4)},
  {p:'Explore',w:'Feb – Mar 2027',t:'Impacts & champions',a:['Change impacts captured in the Fit-to-Standard workshops','Site change champions named across the plants'],...wR(1,1,4,2)},
  {p:'Realize',w:'Apr – Jun 2027',t:'Training readiness',a:['Training needs and role-based materials for Training and UAT','Key users made ready'],...wR(3,1,4,5)},
  {p:'Deploy',w:'Jul – Sep 2027',t:'Pilot & go-live comms',a:['Pilot plants and users briefed (pilot cutover)','Pilot user feedback and readiness check (pilot)','Go-live communications to every plant (production cutover)'],...wR(6,1,4,8)},
  {p:'Hypercare',w:'Oct 2027',t:'Adoption',a:['Floor support','Adoption tracking'],...wR(9,1,4)}];
+/* USA detailed plan v6 (Ved, 14 Dec 18:33): same activities and weeks, decluttered */
+function usa5(groups){
+ const T0=Date.UTC(2027,0,1),T1=Date.UTC(2027,10,1),pc=t=>(t-T0)/(T1-T0)*100,PXW=1050;
+ const months=[];for(let m=0;m<10;m++)months.push([m,Date.UTC(2027,m,1),Date.UTC(2027,m+1,1)]);
+ const iW=i=>{const m=Math.floor((i-9)/4),k=Math.floor(i-9-m*4);const f=(i-9)-m*4-k;return wS(2027,m,k+1)+f*7*DAY};
+ const grid=months.map(([m,a,b],i)=>`<i class="u5gr${i%2?' alt':''}" style="left:${pc(a)}%;width:${pc(b)-pc(a)}%"></i>`).join('')+UPG.map(([a,b])=>`<i class="u5up" style="left:${pc(iW(a))}%;width:${pc(iW(b))-pc(iW(a))}%"></i>`).join('');
+ const head=`<div class="u5hd"><div class="u5corner"><b>USA + Southern</b><span>Key activities · Jan – Oct 2027</span></div><div class="u5ht">
+  <div class="u5ph">${UPH.map(p=>`<span style="left:${pc(p.s)}%;width:${pc(p.e)-pc(p.s)}%;--c:${p.c};--t:${p.t||'#fff'}"><b>${esc(p.lab)}</b></span>`).join('')}</div>
+  <div class="u5mo">${months.map(([m,a,b])=>`<span style="left:${pc(a)}%;width:${pc(b)-pc(a)}%"><b>${MS3[m]}</b><em>${[1,2,3,4].map(k=>`<i style="left:${(wS(2027,m,k)-a)/(b-a)*100}%">${k}</i>`).join('')}</em></span>`).join('')}</div></div></div>`;
+ const bar=(r,c,t)=>{const l=pc(r.s),w=pc(r.e)-l,px=w/100*PXW,txt=r.txt||'',inside=px>=txt.length*5.9+14;
+  return `<div class="u5b${inside?' in':''}" style="left:${l}%;width:${w}%;--c:${c};--t:${t||'#fff'}" title="${esc(r.lab+' · '+txt)}">${inside?`<span>${esc(txt)}</span>`:''}</div>${inside?'':`<span class="u5wk" style="left:calc(${l+w}% + 6px)">${esc(txt)}</span>`}`};
+ const row=(r,c,t)=>{
+  if(r.star!=null)return `<div class="u5r u5gol"><div class="u5l"><b>★ ${esc(r.lab)}</b></div><div class="u5t"><i class="u5star" style="left:${pc(r.star)}%">★</i><span class="u5wk gol" style="left:calc(${pc(r.star)}% + 16px)">Go-live</span></div></div>`;
+  if(r.segs)return `<div class="u5r u5ocm"><div class="u5l"><b>${esc(r.lab)}</b></div><div class="u5t">${r.segs.map(s=>`<div class="u5seg" style="left:${pc(s.s)}%;width:${pc(s.e)-pc(s.s)}%" title="${esc(s.tip||'')}"><span>${esc(s.txt)}</span></div>`).join('')}</div></div>`;
+  return `<div class="u5r"><div class="u5l">${esc(r.lab)}</div><div class="u5t">${bar(r,c,t)}</div></div>`};
+ const body=groups.map((g,gi)=>{
+  const ph=UPH.find(p=>p.lab===g.lab);
+  const when=g.lab==='OCM'?'Jan – Oct':ph?(()=>{const a=new Date(ph.s).getUTCMonth(),b=new Date(ph.e-1).getUTCMonth();return a===b?MS3[a]:MS3[a]+' – '+MS3[b]})():'';
+  if(g.sub){
+   const tags=g.sub.map(sg=>`<div class="u5tag sub" style="--c:${sg.c};--t:${sg.t||'#fff'};flex:${sg.rows.length}"><b>${esc(sg.lab)}</b><small>${esc(sg.when||'')}</small></div>`).join('');
+   const rows=g.sub.map(sg=>`<div class="u5sub">${sg.rows.map(r=>row(r,sg.c,sg.t)).join('')}</div>`).join('');
+   return `<div class="u5g dep" style="--k:${gi}"><div class="u5tags">${tags}</div><div class="u5rows">${rows}</div></div>`}
+  return `<div class="u5g${g.lab==='OCM'?' ocm':''}" style="--k:${gi}"><div class="u5tag${g.rows.length<2&&g.lab!=='OCM'?' one':''}" style="--c:${g.c};--t:${g.t||'#fff'}"><b>${esc(g.lab)}</b>${g.rows.length<2&&g.lab!=='OCM'?'':`<small>${esc(when)}</small>`}</div><div class="u5rows">${g.rows.map(r=>row(r,g.c,g.t)).join('')}</div></div>`}).join('');
+ return `<div class="u5"><div class="u5card">${head}<div class="u5body"><div class="u5ov">${grid}</div>${body}</div></div>
+ <div class="u5leg"><span><i class="k up"></i>SAP upgrade window · no testing or cutover</span><span><i class="k go">★</i>Go-live Friday 1 Oct 2027</span><span><i class="k ocm"></i>OCM</span><span class="muted">Deploy runs in three steps: pilot cutover, pilot, PRD cutover.</span></div></div>`}
 function usaGantt(){
  const P=(lab,b,lt)=>({lab,...b,lt});
  const groups=[
-  {lab:'Prepare',c:'#A9C4DF',t:'#0D2E4A',rows:[P('Project kickoff · project plan, schedule',WB(0,1,4,1)),P('OCM strategy',WB(0,1,4,1)),P('Communication plan',WB(0,1,4,1)),P('Project charter',WB(0,1,4,1)),P('Stakeholder analysis',WB(0,1,4,1)),P('FTS preparation',WB(0,1,4,1))]},
-  {lab:'Explore',c:'#5C9BD4',rows:[P('FTS workshops',WB(1,1,4,2)),P('Backlog confirmation',WB(1,1,4,2)),P('Solution design document preparation',WB(1,1,4,2)),P('Technical and integration design',WB(1,1,4,2)),P('Key data structure finalization',WB(1,1,4,2)),P('Functional requirement specification',WB(1,1,4,2)),P('OCM activities',WB(1,1,4,2))]},
-  {lab:'Realize',c:'#1D5F9A',rows:[P('System configuration and build',WB(3,1,4,4)),P('Mock load',WB(4,1,4)),P('SIT',WB(5,1,2)),P('Training',WB(5,1,3)),P('UAT',WB(5,2,4)),P('Cutover preparation',WB(3,1,4,5))]},
+  {lab:'Prepare',c:'#A9C4DF',t:'#0D2E4A',rows:[P('Project kickoff · project plan, schedule',WB(0,1,1)),P('Project charter',WB(0,1,2)),P('OCM strategy',WB(0,2,3)),P('Communication plan',WB(0,2,3)),P('Stakeholder analysis',WB(0,2,3)),P('FTS preparation',WB(0,3,4))]},
+  {lab:'Explore',c:'#5C9BD4',rows:[P('FTS workshops',WB(1,1,4)),P('Backlog confirmation',WB(1,4,1,2)),P('Key data structure finalization',WB(1,3,1,2)),P('Functional requirement specification',WB(2,1,3)),P('Solution design document preparation',WB(2,1,4)),P('Technical and integration design',WB(2,2,4)),P('OCM activities',WB(1,2,4,2))]},
+  {lab:'Realize',c:'#1D5F9A',rows:[P('System configuration and build',WB(3,1,4,4)),P('Mock load',WB(4,1,4)),P('SIT',WB(5,1,2)),P('Training',WB(5,1,3)),P('UAT',WB(5,2,4)),P('Cutover preparation',WB(5,2,4))]},
   {lab:'Deploy',c:'#0F8F8F',sub:[
-   {lab:'Pilot cutover',when:'Jul 2027',c:'#0B7F80',rows:[P('Identification of plants and users',WB(6,1,4)),P('Quality system preparation for pilot run',WB(6,1,4))]},
-   {lab:'Pilot',when:'Aug 2027',c:'#0F9A92',rows:[P('Run pilot parallel to PRD',WB(7,1,4)),P('Confirmation of pilot run',WB(7,1,4))]},
-   {lab:'PRD cutover',when:'Sep 2027',c:'#14B8A6',rows:[P('Cutover plan execution',WB(8,1,4)),P('PRD master and transaction data cutover',WB(8,1,4)),{lab:'Go-live · Fri 1 Oct 2027',star:Date.UTC(2027,9,1),cls:'gol'}]}]},
+   {lab:'Pilot cutover',when:'Jul 2027',c:'#0B7F80',rows:[P('Identification of plants and users',WB(6,1,2)),P('Quality system preparation for pilot run',WB(6,2,4))]},
+   {lab:'Pilot',when:'Aug 2027',c:'#0F9A92',rows:[P('Run pilot parallel to PRD',WB(7,1,3)),P('Confirmation of pilot run',WB(7,3,4))]},
+   {lab:'PRD cutover',when:'Sep 2027',c:'#14B8A6',rows:[P('Cutover plan execution',WB(8,1,3)),P('PRD master and transaction data cutover',WB(8,2,4)),{lab:'Go-live · Fri 1 Oct 2027',star:Date.UTC(2027,9,1),cls:'gol'}]}]},
   {lab:'Hypercare',c:'#F28C28',t:'#0D2E4A',rows:[P('Hypercare · Oct 2027',WB(9,1,4))]},
-  {lab:'OCM',c:'#7E57C2',rows:[{lab:'Organizational change management (OCM)',cls:'tall',segs:UOCM.map(o=>({s:o.s,e:o.e,txt:o.t,c:'#7E57C2',tip:o.p+' · '+o.a.join(' · ')}))}]}];
+  {lab:'OCM',c:'#7E57C2',rows:[{lab:'Change management (OCM)',cls:'tall',segs:UOCM.map(o=>({s:o.s,e:o.e,txt:o.t,c:'#7E57C2',tip:o.p+' · '+o.a.join(' · ')}))}]}];
  const months=[];for(let m=0;m<10;m++)months.push({s:Date.UTC(2027,m,1),e:Date.UTC(2027,m+1,1),lab:MS3[m]+(m===0?' 2027':'')});
  const cols=[];for(let m=0;m<10;m++)for(let k=1;k<=4;k++)cols.push({s:wS(2027,m,k),e:wE(2027,m,k),lab:'W'+k});
  const iW=i=>{const m=Math.floor((i-9)/4),k=Math.floor(i-9-m*4);const f=(i-9)-m*4-k;return wS(2027,m,k+1)+f*7*DAY};
- return rgantt({from:Date.UTC(2027,0,1),to:Date.UTC(2027,10,1),months,cols,corner:'USA + Southern · key activities',colLab:'Week',phases:UPH,phLab:'Phases',phStack:1,groups,rh:13.6,W:1110,
+ const u5h=usa5(groups);if(u5h)return u5h;return rgantt({from:Date.UTC(2027,0,1),to:Date.UTC(2027,10,1),months,cols,corner:'USA + Southern · key activities',colLab:'Week',phases:UPH,phLab:'Phases',phStack:1,groups,rh:13.6,W:1110,
   bands:UPG.map(([a,b])=>({s:iW(a),e:iW(b),cls:'up',t:'SAP upgrade window'})),go:{d:Date.UTC(2027,9,1),txt:''},
-  legend:['<span><i class="lg1"></i>SAP upgrade window · no testing or cutover</span>','<span><i class="lg2">★</i>Go-live Friday 1 Oct 2027</span>','<span><i class="lg3"></i>OCM · hover a segment for its activities</span>','<span class="muted">Deploy runs in three steps: pilot cutover, pilot, PRD cutover.</span>']})}
+  legend:['<span><i class="lg1"></i>SAP upgrade window · no testing or cutover</span>','<span><i class="lg2">★</i>Go-live Friday 1 Oct 2027</span>','<span><i class="lg3"></i>OCM</span>','<span class="muted">Deploy runs in three steps: pilot cutover, pilot, PRD cutover.</span>']})}
 function usaOcmView(){
  return `<div class="uocm2">${UOCM.map((o,i)=>`<div class="uoc2" style="--k:${i};--c:${['#A9C4DF','#5C9BD4','#1D5F9A','#0F8F8F','#F28C28'][i]};--t:${i<1||i>3?'#0D2E4A':'#fff'}"><div class="uoc2h"><span>${i+1}</span><div><b>${o.p}</b><small>${o.w}</small></div></div><div class="uoc2t">${esc(o.t)}</div><ul>${o.a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div>
  <div class="note">A dedicated OCM track runs through every phase of the USA + Southern rollout, from the first phase onward. It is specific to the USA, not shared with the other regions.</div>`}
@@ -3699,7 +3973,7 @@ function enDet(){const e=ENB[U.en];
   :e.ocm?`<div class="eocm">${UOCM.map((o,i)=>`<div style="--k:${i}"><b>${o.p}</b><em>${esc(o.t)}</em><small>${esc(o.a[0])}</small></div>`).join('')}</div>`:'';
  return `<div class="edet2" style="--c:${e.c}"><div class="edh"><span class="edn">${String(U.en+1).padStart(2,'0')}</span><span class="edi">${e.i}</span><div><small>Success enabler ${U.en+1} of ${ENB.length}</small><h3>${esc(e.n)}</h3><p class="eds">${esc(e.s)}</p></div>${e.img?`<img class="edlg" src="${IMG[e.img]}" alt="">`:''}</div>
  <p class="edp">${esc(e.d)}</p><ul class="edb">${e.b.map((x,i)=>`<li style="--k:${i}">${esc(x)}</li>`).join('')}</ul>${extra}
- <div class="ephs"><div class="ephl">Where it works in the plan</div><div class="ephr">${[['Prepare','Jan – Feb'],['Explore','Feb – Mar'],['Realize','Apr – Jun'],['Deploy','Jul – Sep'],['Hypercare','Oct']].map(([ph,m],i)=>{const on=e.w.includes('All phases')||e.w.includes(ph)||(ph==='Hypercare'&&e.w.includes('Run'));return `<div class="${on?'on':''}" style="--k:${i}"><b>${ph}</b><small>${m} 2027</small></div>`}).join('')}</div></div>
+ <div class="ephs"><div class="ephl">Where it works in the plan</div><div class="ephr">${[['Prepare','Jan'],['Explore','Feb – Mar'],['Realize','Apr – Jun'],['Deploy','Jul – Sep'],['Hypercare','Oct']].map(([ph,m],i)=>{const on=e.w.includes('All phases')||e.w.includes(ph)||(ph==='Hypercare'&&e.w.includes('Run'));return `<div class="${on?'on':''}" style="--k:${i}"><b>${ph}</b><small>${m} 2027</small></div>`}).join('')}</div></div>
  <div class="edw"><span class="usp"></span><button class="btn2 sm" data-en="${(U.en+ENB.length-1)%ENB.length}">‹</button><button class="btn2 sm pri" data-en="${(U.en+1)%ENB.length}">Next ›</button></div></div>`}
 function enWheel(){
  const n=ENB.length,R1=128,R2=232,cx=260,cy=260,F='font-family="Inter"';let s='';
@@ -4005,7 +4279,7 @@ function wsDive(w){let tabs;
    <div class="note"><b>No additional QM scope item is needed.</b> Each improvement runs on scope items already in the R1 scope (validated in fit-gap).</div>${SRC('')}`;
   tabs=[['Challenges',ch],['Improvements',imp],['Scope-item matrix',mx],['Key activities',wsPlan(w)],['RACI',raciPane(w)],['Assumptions & exclusions',asmBoth(w)],['Team & responsibilities',teamPane(w)],['Availability',availPane(w)],['Exit criteria',exitPane(w)]];
  }
- return diveShell({kick:'SAP workstream',title:w.name+' · '+w.long,meta:[w.window],bigL:'Go-live',big:w.goTxt,bigS:w.id==='qms'?'Phase 1 '+cd('2027-05-01'):cd(w.go),ph:IMG[DPH[w.id]],tabs});
+ return diveShell({kick:'SAP workstream',title:w.name+' · '+w.long,meta:[w.window],bigL:'Go-live',big:w.goTxt,bigS:w.id==='qms'?'Phase 1':cd(w.go),ph:IMG[DPH[w.id]],tabs});
 }
 
 /* ===================== shell, routing, maps ===================== */
