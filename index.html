@@ -2689,6 +2689,12 @@ i.zH,.uis.zH{background:#7E57C2}
 .p6w .p6i .btn2{background:#fff;color:#0D2E4A;border-color:#fff;white-space:nowrap}
 .p6w .p6i .btn2.pri{background:#F28C28;color:#fff;border-color:#F28C28}
 .p6w .p6i>b{white-space:nowrap;margin-right:6px;flex:none}
+.p6chip{gap:4px;padding:1px 6px 1px 1px;font-size:10px}.p6chip em{min-width:0;width:auto;height:15px;border-radius:8px;padding:0 5px;font-size:9.5px;white-space:nowrap}
+.p6chip{flex-direction:column;align-items:flex-start;gap:0;border-radius:7px;padding:2px 7px 2px 8px;line-height:13px;box-shadow:inset 3px 0 0 var(--c)}
+.p6chip em{background:none;padding:0;height:auto;color:#0D2E4A;font-size:10.5px;font-weight:800;margin:0}
+.p6ms{height:110px}
+.p6r.p6big{height:46px}.p6r.p6sm{height:37px}
+.p6chip{cursor:default}.p6chip span{display:block;white-space:nowrap}.p6chip button{border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer}.p6chip button:hover{text-decoration:underline}.p6chip button.dim{opacity:.3}
 
 /* ---------- USA detailed plan v6 ---------- */
 .u5{flex:1;min-height:0;display:flex;flex-direction:column;gap:6px;--tw:118px;--lw:372px;--rh:15.6px}
@@ -2966,7 +2972,7 @@ const RISKS=[
  [2,'High','SAP release upgrades','Feb and Aug upgrade windows fall in CE hypercare, Monterrey UAT and cutover, Asia SIT and the USA + Southern pilot','Regression on the upgrade test tenant; no UAT, SIT or cutover in an upgrade window; transport freeze','Architecture lead, Test lead',0,'Feb and Aug upgrade windows fall in CE hypercare, Monterrey UAT and cutover, Asia SIT and the USA + Southern pilot','No UAT, SIT or cutover in an upgrade window; transport freeze'],
  [3,'High','One shared tenant with live regions','Every rollout changes the tenant already live for Canada and Guadalajara (and later CE)','Clean core and design authority; regression suite on all live entities in each SIT/UAT','Architecture lead',0,'Every rollout changes the tenant already live for Canada and Guadalajara (and later CE)','Clean core and design authority; regression suite on all live entities'],
  [4,'Med','Workstreams land mid-wave','IAG Phase 1 goes live 1 Apr, four days before Asia; MDG (all five initial-wave regions, including Asia) and QMS Phase 1 go live 1 May, after Asia hypercare (to week of 26 Apr); Ariba and QMS Phase 2 go live 1 Jul','Joint integration test cycle; align data loads with MDG rules','PMO, workstream leads',1,'IAG Phase 1 goes live 1 Apr, four days before Asia; MDG and QMS P1 1 May, after Asia hypercare (to week of 26 Apr)','Joint integration test cycle; align data loads with MDG rules'],
- [5,'High','Central Europe window over year-end','14 weeks from 28 Oct to go-live; SIT runs to 8 Jan and end-user training to 15 Jan, across the holiday weeks; KSeF and NAV e-invoicing are statutory blockers','Early test access for KSeF/NAV; confirm holiday cover; Go / No-Go 25 Jan on readiness evidence','CE rollout lead',0,'SIT and training run into the holiday weeks; KSeF and NAV e-invoicing are statutory blockers','Early test access for KSeF/NAV; Go / No-Go 25 Jan on readiness evidence'],
+ [5,'High','Central Europe testing window','14 weeks from 28 Oct to go-live; SIT runs to 8 Jan and end-user training to 15 Jan, across the holiday weeks; KSeF and NAV e-invoicing are statutory blockers','Early test access for KSeF/NAV; confirm holiday cover; Go / No-Go 25 Jan on readiness evidence','CE rollout lead',0,'SIT and training run into the holiday weeks; KSeF and NAV e-invoicing are statutory blockers','Early test access for KSeF/NAV; Go / No-Go 25 Jan on readiness evidence'],
  [6,'Med','Later waves are only indicative','Phase dates for Monterrey, Asia and UK + Dundalk are estimates; GSI scope and user counts are firmed up at each Prepare gate',"Baseline each wave's detailed plan at its Prepare gate; confirm users and GSI before Explore",'PMO, rollout leads',0,'Phase dates for Monterrey, Asia and UK + Dundalk are estimates',"Baseline each wave's detailed plan at its Prepare gate"],
  [7,'Med','Multi-country localization and adoption','Asia (HK, CN, SG, TW) and UK/IE tax and e-invoicing scoped in each Prepare phase; many languages and sites to bring along','Local tax review in each Prepare; change champions per site; readiness surveys before UAT and go-live','Rollout leads, OCM lead',0,'Asia and UK/IE tax and e-invoicing scoped in each Prepare phase; many languages and sites','Local tax review in each Prepare; change champions per site'],
  [8,'High','Lack of organizational change management','Without a dedicated OCM stream and visible sponsors, users across seven regions resist the new processes and adoption drops after go-live','OCM lead and sponsor named in Prepare; change champions per site; readiness at each Go / No-Go','Executive sponsor, OCM lead',0,'Without a dedicated OCM stream and visible sponsors, adoption drops after go-live','OCM lead and sponsor named in Prepare; readiness at each Go / No-Go'],
@@ -3582,7 +3588,7 @@ function x5HTML(R){
  const golive=MONTHS.map(()=>[]);rows.forEach(r=>{if(r.go!=null)golive[mOf(r.go)].push(r)});
  const cal=MONTHS.map(([m,s,n,y],i)=>{const g=golive[i];
   const tags=(i===1?`<span class="p6tg hol" style="left:${(X5HOL-s)/n*100}%;width:${100/n}%"></span>`:'')+UPG.filter(([a])=>a>=s&&a<s+n).map(([a,b])=>`<span class="p6tg up" style="left:${(a-s)/n*100}%;width:${(b-a)/n*100}%"></span>`).join('');
-  return `<div class="p6m${g.length?' has':''}${i%2?' alt':''}" style="left:${pc(s)}%;width:${pc(n)}%">${tags}<div class="p6mn"><b>${m}</b>${y?`<small>${y}</small>`:''}</div><div class="p6gl">${g.map(r=>`<button class="p6chip" data-f="${r.kind}:${r.id}" style="--c:${r.col}" title="Go-live ${esc(r.lab)} · ${esc(r.goTxt)}"><em>${esc(r.goTxt.split(' ')[0])}</em>${esc(r.short)}</button>`).join('')}</div></div>`}).join('');
+  return `<div class="p6m${g.length?' has':''}${i%2?' alt':''}" style="left:${pc(s)}%;width:${pc(n)}%">${tags}<div class="p6mn"><b>${m}</b>${y?`<small>${y}</small>`:''}</div><div class="p6gl">${(()=>{const D={};g.forEach(r=>{const d=r.goTxt.replace(/ 20\d\d$/,'');(D[d]=D[d]||[]).push(r)});return Object.entries(D).sort((x,y)=>parseInt(x[0])-parseInt(y[0])).map(([d,L])=>`<div class="p6chip" style="--c:${L[0].col}"><em>${esc(d)}</em><span>${L.map(r=>`<button data-f="${r.kind}:${r.id}" title="Go-live ${esc(r.lab)} · ${esc(r.goTxt)}">${esc(r.short)}</button>`).join(' · ')}</span></div>`).join('')})()}</div></div>`}).join('');
  const grid=MONTHS.map(([m,s,n],i)=>`<i class="p6gr${i%2?' alt':''}" style="left:${pc(s)}%;width:${pc(n)}%"></i>`).join('')+UPG.map(([a,b])=>`<i class="p6up" style="left:${pc(a)}%;width:${pc(b-a)}%"></i>`).join('')+`<i class="p6hol" style="left:${pc(X5HOL)}%;width:${pc(1)}%"></i>`;
  const piece=(b,s,e,lane,nl,first,last,lab,big)=>{const wpx=(e-s+1)*PW,nm=b.n||P5N[b.k],fs=big&&nl<2?5.7:5.5,fit=lab&&wpx>=nm.length*fs+(b.k==='run5'?28:14);
   return `<div class="p6b${b.ge?' ge':''}${nl>1?' l2 ln'+lane:''}${first?' f':''}${last?' z':''}" data-k="${b.k}" title="${esc(nm+' · '+(b.t||monR(b.s,b.e)))}" style="left:${pc(s)}%;width:${pc(e-s+1)}%;--c:${b.c||P5C[b.k]};--t:${b.tc||P5T[b.k]}"><span>${fit?esc(nm):''}</span></div>`};
@@ -3618,14 +3624,14 @@ AFTER.plan=v=>{
   $$('.p6pk',v).forEach(b=>b.classList.toggle('on',b.dataset.f===f));
   const [kind,val]=f==='all'?['all','']:f.split(':');
   $$('.p6r',v).forEach(r=>{const on=(kind==='region'||kind==='ws')?(r.dataset.id===val&&r.dataset.kind===kind):true;r.classList.toggle('dim',!on);r.classList.toggle('hot',(kind==='region'||kind==='ws')&&on)});
-  $$('.p6chip',v).forEach(c=>{const [ck,cv]=c.dataset.f.split(':');c.classList.toggle('dim',(kind==='region'||kind==='ws')&&!(ck===kind&&cv===val))});
+  $$('.p6chip button',v).forEach(c=>{const [ck,cv]=c.dataset.f.split(':');c.classList.toggle('dim',(kind==='region'||kind==='ws')&&!(ck===kind&&cv===val))});
   $$('.p6b',v).forEach(b=>b.classList.toggle('dim',kind==='phase'&&b.dataset.k!==val));
   root.classList.toggle('filt',kind!=='all');
   if(kind==='all')info.innerHTML='';
   else if(kind==='phase'){const p=P5D.find(x=>x.k===val);info.innerHTML=`<b>${p.n}</b><span>${p.d.map(esc).join(' · ')}</span><button class="btn2 sm" data-f="all">Show all</button>`}
   else{const w=kind==='region'?WAVES.find(x=>x.id===val):WS[val];const r=by(val,kind);info.innerHTML=`<b>${esc(w.name)}</b><span>${esc((val==='qms'||val==='iag')?'Phase 1 and Phase 2 are both highlighted':sum(r))}</span><button class="btn2 sm" data-f="all">Show all</button><button class="btn2 pri sm" data-open="${val}">Open detailed plan</button>`}
  };
- root.addEventListener('click',e=>{const b=e.target.closest('#mpf .mpc,.p6pk,.p6chip,#mpi [data-f]');if(!b)return;const f=b.dataset.f;set(f===cur&&!b.classList.contains('mpc')?'all':f)});
+ root.addEventListener('click',e=>{const b=e.target.closest('#mpf .mpc,.p6pk,.p6chip button,#mpi [data-f]');if(!b)return;const f=b.dataset.f;set(f===cur&&!b.classList.contains('mpc')?'all':f)});
  set('all');
 };
 /* ---------- key-activity chart (blue bars, text in the chart, minimal legend) ---------- */
