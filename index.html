@@ -2694,7 +2694,7 @@ const WAVES=[
   hub:'Bring USA + Southern onto S/4HANA',hubTxt:'USA + Southern (non-ITAR) joins the tenant: 4 company codes, 69 plants and 618 users. Prepare starts in January 2027, the pilot runs in August and go-live is Friday 1 Oct 2027.',
   scope:[['Move off MDS','MDS, the legacy system, is replaced: 4 company codes and 69 plants move to S/4HANA Cloud Public Edition.'],['GSI roll-out','198 scope items are already activated in the Supply Technologies tenant. Fit-to-Standard workshops confirm the USA backlog and show the business only the delta to the template.'],['Scope boundaries','Non-ITAR sites only. US and Canadian localization already live on the tenant is reused.'],['Build, test and cutover','System configuration and build, mock load, SIT, training, UAT and cutover preparation, then pilot cutover, a pilot run parallel to production and the production cutover.'],['OCM and hypercare','A dedicated USA OCM track in every phase, from strategy and stakeholder analysis to go-live communications, then hypercare after go-live.']],
   pins:[],region:[37,-92],
-  plan:[['prep',W('Jan',1,27),W('Jan',4,27),'Jan W1 – Jan W4 · 4 wks'],['explore',W('Feb',1,27),W('Mar',4,27),'Feb W1 – Mar W4 · 8 wks'],['build',W('Apr',1,27),W('May',4,27),'Apr W1 – May W4 · 8 wks'],['mock',W('May',1,27),W('May',4,27),'May W1 – May W4 · 4 wks'],['sit',W('Jun',1,27),W('Jun',2,27),'Jun W1 – Jun W2 · 2 wks'],['train',W('Jun',1,27),W('Jun',3,27),'Jun W1 – Jun W3 · 3 wks'],['uat',W('Jun',2,27),W('Jun',4,27),'Jun W2 – Jun W4 · 3 wks'],['cpilot',W('Jul',1,27),W('Jul',4,27),'Jul W1 – Jul W4 · cutover for pilot'],['pilot',W('Aug',1,27),W('Aug',4,27),'Aug W1 – Aug W4 · pilot run in the quality system'],['prd',W('Sep',1,27),W('Sep',4,27),'Sep W1 – Sep W4 · production cutover'],['hyper',W('Oct',1,27),W('Oct',4,27),'Oct W1 – Oct W4 · 4 wks']],
+  plan:[['prep',W('Jan',1,27),W('Feb',4,27),'Jan W1 – Feb W4 · 8 wks'],['explore',W('Feb',1,27),W('Mar',4,27),'Feb W1 – Mar W4 · 8 wks'],['build',W('Apr',1,27),W('May',4,27),'Apr W1 – May W4 · 8 wks'],['mock',W('May',1,27),W('May',4,27),'May W1 – May W4 · 4 wks'],['sit',W('Jun',1,27),W('Jun',2,27),'Jun W1 – Jun W2 · 2 wks'],['train',W('Jun',1,27),W('Jun',3,27),'Jun W1 – Jun W3 · 3 wks'],['uat',W('Jun',2,27),W('Jun',4,27),'Jun W2 – Jun W4 · 3 wks'],['cpilot',W('Jul',1,27),W('Jul',4,27),'Jul W1 – Jul W4 · cutover for pilot'],['pilot',W('Aug',1,27),W('Aug',4,27),'Aug W1 – Aug W4 · pilot run in the quality system'],['prd',W('Sep',1,27),W('Sep',4,27),'Sep W1 – Sep W4 · production cutover'],['hyper',W('Oct',1,27),W('Oct',4,27),'Oct W1 – Oct W4 · 4 wks']],
   src:DECK+', slides 23–26'}
 ];
 
@@ -3640,9 +3640,9 @@ const wR=(m,a,b,m2)=>({s:wS(2027,m,a),e:wE(2027,m2==null?m:m2,b)});
 const wLab=(m,a,b,m2)=>m2==null||m2===m?(a===1&&b===4?MS3[m]:`${MS3[m]} W${a}${b!==a?'–W'+b:''}`):`${MS3[m]}${a!==1?' W'+a:''} – ${MS3[m2]}${b!==4?' W'+b:''}`;
 const WB=(m,a,b,m2)=>({...wR(m,a,b,m2),txt:wLab(m,a,b,m2)});
 /* USA: phase windows from the USA plan; activities exactly as Arpith listed them */
-const UPH=[{lab:'Prepare',...wR(0,1,4),c:'#A9C4DF',t:'#0D2E4A'},{lab:'Explore',...wR(1,1,4,2),c:'#5C9BD4'},{lab:'Realize',...wR(3,1,4,5),c:'#1D5F9A'},{lab:'Pilot cutover',...wR(6,1,4),c:'#0B7F80'},{lab:'Pilot',...wR(7,1,4),c:'#0F9A92'},{lab:'PRD cutover',...wR(8,1,4),c:'#14B8A6'},{lab:'Hypercare',...wR(9,1,4),c:'#F28C28',t:'#0D2E4A'}];
+const UPH=[{lab:'Prepare',...wR(0,1,4,1),c:'#A9C4DF',t:'#0D2E4A'},{lab:'Explore',...wR(1,1,4,2),c:'#5C9BD4'},{lab:'Realize',...wR(3,1,4,5),c:'#1D5F9A'},{lab:'Pilot cutover',...wR(6,1,4),c:'#0B7F80'},{lab:'Pilot',...wR(7,1,4),c:'#0F9A92'},{lab:'PRD cutover',...wR(8,1,4),c:'#14B8A6'},{lab:'Hypercare',...wR(9,1,4),c:'#F28C28',t:'#0D2E4A'}];
 const UOCM=[
- {p:'Prepare',w:'Jan 2027',t:'Strategy & stakeholders',a:['USA OCM strategy','Stakeholder analysis across the 4 company codes','Communication plan'],...wR(0,1,4)},
+ {p:'Prepare',w:'Jan – Feb 2027',t:'Strategy & stakeholders',a:['USA OCM strategy','Stakeholder analysis across the 4 company codes','Communication plan'],...wR(0,1,4)},
  {p:'Explore',w:'Feb – Mar 2027',t:'Impacts & champions',a:['Change impacts captured in the Fit-to-Standard workshops','Site change champions named across the plants'],...wR(1,1,4,2)},
  {p:'Realize',w:'Apr – Jun 2027',t:'Training readiness',a:['Training needs and role-based materials for Training and UAT','Key users made ready'],...wR(3,1,4,5)},
  {p:'Deploy',w:'Jul – Sep 2027',t:'Pilot & go-live comms',a:['Pilot plants and users briefed (pilot cutover)','Pilot user feedback and readiness check (pilot)','Go-live communications to every plant (production cutover)'],...wR(6,1,4,8)},
@@ -3650,7 +3650,7 @@ const UOCM=[
 function usaGantt(){
  const P=(lab,b,lt)=>({lab,...b,lt});
  const groups=[
-  {lab:'Prepare',c:'#A9C4DF',t:'#0D2E4A',rows:[P('Project kickoff · project plan, schedule',WB(0,1,4)),P('OCM strategy',WB(0,1,4)),P('Communication plan',WB(0,1,4)),P('Project charter',WB(0,1,4)),P('Stakeholder analysis',WB(0,1,4)),P('FTS preparation',WB(0,1,4))]},
+  {lab:'Prepare',c:'#A9C4DF',t:'#0D2E4A',rows:[P('Project kickoff · project plan, schedule',WB(0,1,4,1)),P('OCM strategy',WB(0,1,4,1)),P('Communication plan',WB(0,1,4,1)),P('Project charter',WB(0,1,4,1)),P('Stakeholder analysis',WB(0,1,4,1)),P('FTS preparation',WB(0,1,4,1))]},
   {lab:'Explore',c:'#5C9BD4',rows:[P('FTS workshops',WB(1,1,4,2)),P('Backlog confirmation',WB(1,1,4,2)),P('Solution design document preparation',WB(1,1,4,2)),P('Technical and integration design',WB(1,1,4,2)),P('Key data structure finalization',WB(1,1,4,2)),P('Functional requirement specification',WB(1,1,4,2)),P('OCM activities',WB(1,1,4,2))]},
   {lab:'Realize',c:'#1D5F9A',rows:[P('System configuration and build',WB(3,1,4,4)),P('Mock load',WB(4,1,4)),P('SIT',WB(5,1,2)),P('Training',WB(5,1,3)),P('UAT',WB(5,2,4)),P('Cutover preparation',WB(3,1,4,5))]},
   {lab:'Deploy',c:'#0F8F8F',sub:[
@@ -3662,7 +3662,7 @@ function usaGantt(){
  const months=[];for(let m=0;m<10;m++)months.push({s:Date.UTC(2027,m,1),e:Date.UTC(2027,m+1,1),lab:MS3[m]+(m===0?' 2027':'')});
  const cols=[];for(let m=0;m<10;m++)for(let k=1;k<=4;k++)cols.push({s:wS(2027,m,k),e:wE(2027,m,k),lab:'W'+k});
  const iW=i=>{const m=Math.floor((i-9)/4),k=Math.floor(i-9-m*4);const f=(i-9)-m*4-k;return wS(2027,m,k+1)+f*7*DAY};
- return rgantt({from:Date.UTC(2027,0,1),to:Date.UTC(2027,10,1),months,cols,corner:'USA + Southern · key activities',colLab:'Week',phases:UPH,phLab:'Phases',groups,rh:14,W:1110,
+ return rgantt({from:Date.UTC(2027,0,1),to:Date.UTC(2027,10,1),months,cols,corner:'USA + Southern · key activities',colLab:'Week',phases:UPH,phLab:'Phases',phStack:1,groups,rh:13.6,W:1110,
   bands:UPG.map(([a,b])=>({s:iW(a),e:iW(b),cls:'up',t:'SAP upgrade window'})),go:{d:Date.UTC(2027,9,1),txt:''},
   legend:['<span><i class="lg1"></i>SAP upgrade window · no testing or cutover</span>','<span><i class="lg2">★</i>Go-live Friday 1 Oct 2027</span>','<span><i class="lg3"></i>OCM · hover a segment for its activities</span>','<span class="muted">Deploy runs in three steps: pilot cutover, pilot, PRD cutover.</span>']})}
 function usaOcmView(){
@@ -3699,7 +3699,7 @@ function enDet(){const e=ENB[U.en];
   :e.ocm?`<div class="eocm">${UOCM.map((o,i)=>`<div style="--k:${i}"><b>${o.p}</b><em>${esc(o.t)}</em><small>${esc(o.a[0])}</small></div>`).join('')}</div>`:'';
  return `<div class="edet2" style="--c:${e.c}"><div class="edh"><span class="edn">${String(U.en+1).padStart(2,'0')}</span><span class="edi">${e.i}</span><div><small>Success enabler ${U.en+1} of ${ENB.length}</small><h3>${esc(e.n)}</h3><p class="eds">${esc(e.s)}</p></div>${e.img?`<img class="edlg" src="${IMG[e.img]}" alt="">`:''}</div>
  <p class="edp">${esc(e.d)}</p><ul class="edb">${e.b.map((x,i)=>`<li style="--k:${i}">${esc(x)}</li>`).join('')}</ul>${extra}
- <div class="ephs"><div class="ephl">Where it works in the plan</div><div class="ephr">${[['Prepare','Jan'],['Explore','Feb – Mar'],['Realize','Apr – Jun'],['Deploy','Jul – Sep'],['Hypercare','Oct']].map(([ph,m],i)=>{const on=e.w.includes('All phases')||e.w.includes(ph)||(ph==='Hypercare'&&e.w.includes('Run'));return `<div class="${on?'on':''}" style="--k:${i}"><b>${ph}</b><small>${m} 2027</small></div>`}).join('')}</div></div>
+ <div class="ephs"><div class="ephl">Where it works in the plan</div><div class="ephr">${[['Prepare','Jan – Feb'],['Explore','Feb – Mar'],['Realize','Apr – Jun'],['Deploy','Jul – Sep'],['Hypercare','Oct']].map(([ph,m],i)=>{const on=e.w.includes('All phases')||e.w.includes(ph)||(ph==='Hypercare'&&e.w.includes('Run'));return `<div class="${on?'on':''}" style="--k:${i}"><b>${ph}</b><small>${m} 2027</small></div>`}).join('')}</div></div>
  <div class="edw"><span class="usp"></span><button class="btn2 sm" data-en="${(U.en+ENB.length-1)%ENB.length}">‹</button><button class="btn2 sm pri" data-en="${(U.en+1)%ENB.length}">Next ›</button></div></div>`}
 function enWheel(){
  const n=ENB.length,R1=128,R2=232,cx=260,cy=260,F='font-family="Inter"';let s='';
