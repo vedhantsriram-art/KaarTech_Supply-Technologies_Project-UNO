@@ -2820,6 +2820,8 @@ i.zH,.uis.zH{background:#7E57C2}
 #v-signavio .vh.hasSub .vtabs button{font-size:15px;padding:6px 14px 6px 6px;gap:8px}
 .subtabs button small{margin-left:6px;font-size:12.5px;font-weight:700;opacity:.65}
 #dive .esw{height:100%;min-height:0}#dive .esl{min-height:0}#dive .ewh{width:552px;height:552px}
+
+#dive .upw{min-height:0}#dive .dpane{min-height:0}
 </style>
 </head>
 <body>
@@ -2901,15 +2903,15 @@ const WAVES=[
   pins:[['Monterrey',25.69,-100.32]],
   plan:[['prep',W('Dec',1,26),W('Dec',2,26),'Dec W1 – Dec W2 · 2 wks'],['explore',W('Dec',3,26),W('Jan',1,27),'Dec W3 – Jan W1 · 4 wks'],['build',W('Jan',1,27),W('Jan',4,27),'Jan W1 – Jan W4 · 4 wks'],['mock',W('Jan',4,27),W('Jan',4,27),'Jan W4 · 1 wk'],['sit',W('Feb',1,27),W('Feb',1,27),'Feb W1 · 1 wk'],['train',W('Feb',1,27),W('Feb',2,27),'Feb W1 – Feb W2 · 2 wks'],['uat',W('Feb',2,27),W('Feb',3,27),'Feb W2 – Feb W3 · 2 wks'],['co',W('Feb',4,27),W('Feb',4,27),'Feb W4 · 1 wk'],['hyper',W('Mar',1,27),W('Mar',4,27),'Mar W1 – Mar W4 · 4 wks']],
   src:DECK+', slides 11–14'},
- {id:'asia',no:3,name:'Asia',short:'Asia',cc:'HK · SH · SZ · SG · TW',col:'#2A9D8F',go:'2027-04-05',goTxt:'5 Apr 2027',goW:W('Apr',1,27),
-  window:'18 weeks · from 1 Dec 2026',users:'99+',usersN:99,
-  tiles:[['rocket','5 Apr','Go-live','5 Apr 2027 (Monday)'],['calendar-range','18 wks','Project window','1 Dec 2026 to go-live, then 4 weeks of hypercare'],['users','99+','Users','99 users across HK, China, Singapore and Taiwan']],
+ {id:'asia',no:3,name:'Asia',short:'Asia',cc:'HK · SH · SZ · SG · TW',col:'#2A9D8F',go:'2027-05-05',goTxt:'5 May 2027',goW:W('May',1,27),
+  window:'17 weeks · from 4 Jan 2027',users:'99+',usersN:99,
+  tiles:[['rocket','5 May','Go-live','5 May 2027 (Wednesday)'],['calendar-range','17 wks','Project window','4 Jan 2027 to go-live, then 4 weeks of hypercare'],['users','99+','Users','99 users across HK, China, Singapore and Taiwan']],
   sites:[['Shenzhen',35],['Taiwan',23],['Singapore',18],['Shanghai',17],['Hong Kong',6]],
   facts:[['server','Platform','Same S/4HANA Cloud tenant as Canada, Mexico and Central Europe'],['git-branch','Approach','Delta on the existing template'],['list-checks','GSI to roll out','170 scope items, the same set as every region; shown in Fit-to-Standard'],['landmark','Localization','Multi-country: HK, China, Singapore and Taiwan, scoped in Prepare']],
-  hub:'Bring five Asian sites onto the global template',hubTxt:'HK, Shanghai, Shenzhen, Singapore and Taiwan join the S/4HANA Cloud tenant. 18-week window, go-live 5 Apr 2027.',
+  hub:'Bring five Asian sites onto the global template',hubTxt:'HK, Shanghai, Shenzhen, Singapore and Taiwan join the S/4HANA Cloud tenant. 17-week window, go-live 5 May 2027.',
   scope:[['Replace the legacy ERP','Retire the legacy ERPs used at the Asian sites and move core processes to S/4HANA.'],['GSI roll-out','Confirm best-practice scope items (GSI) to L3 on the global template and show the delta to the business in Explore.'],['Localization and tax','Country-specific tax, e-invoicing and banking requirements for HK, China, Singapore and Taiwan, scoped in Prepare and validated by local tax.'],['Build, test and cutover','Delta design, build, SIT and UAT across time zones, mock loads, dress rehearsal and Go / No-Go.'],['Training, OCM and hypercare','Local-language training and change support for each site, four weeks of hypercare, legacy decommissioning.']],
   pins:[['Hong Kong',22.3,114.17],['Shanghai',31.23,121.47],['Shenzhen',22.54,114.06],['Singapore',1.35,103.82],['Taiwan',23.7,121.0]],
-  plan:[['prep',W('Dec',1,26),W('Dec',2,26),'Dec W1 – Dec W2 · 2 wks'],['explore',W('Dec',1,26),W('Jan',2,27),'Dec W1 – Jan W2 · 6 wks'],['build',W('Jan',1,27),W('Feb',3,27),'Jan W1 – Feb W3 · 7 wks'],['mock',W('Feb',1,27),W('Feb',4,27),'Feb W1 – Feb W4 · 4 wks'],['sit',W('Feb',2,27),W('Feb',4,27),'Feb W2 – Feb W4 · 3 wks'],['train',W('Feb',4,27),W('Mar',2,27),'Feb W4 – Mar W2 · 3 wks'],['uat',W('Mar',1,27),W('Mar',3,27),'Mar W1 – Mar W3 · 3 wks'],['co',W('Mar',4,27),W('Mar',4,27),'Mar W4 · 1 wk'],['hyper',W('Apr',1,27),W('Apr',4,27),'Apr W1 – Apr W4 · 4 wks']],
+  plan:[['prep',W('Jan',1,27),W('Jan',2,27),'Jan W1 – Jan W2 · 2 wks'],['explore',W('Jan',1,27),W('Feb',2,27),'Jan W1 – Feb W2 · 6 wks'],['build',W('Feb',1,27),W('Mar',3,27),'Feb W1 – Mar W3 · 7 wks'],['mock',W('Mar',1,27),W('Mar',4,27),'Mar W1 – Mar W4 · 4 wks'],['sit',W('Mar',2,27),W('Mar',4,27),'Mar W2 – Mar W4 · 3 wks'],['train',W('Mar',4,27),W('Apr',2,27),'Mar W4 – Apr W2 · 3 wks'],['uat',W('Apr',1,27),W('Apr',3,27),'Apr W1 – Apr W3 · 3 wks'],['co',W('Apr',4,27),W('Apr',4,27),'Apr W4 · 1 wk'],['hyper',W('May',1,27),W('May',4,27),'May W1 – May W4 · 4 wks']],
   src:DECK+', slides 15–18'},
  {id:'uk',no:4,name:'UK + Dundalk',short:'UK + Dundalk',cc:'UK · IE',col:'#5FA8E8',go:'2027-07-05',goTxt:'5 Jul 2027',goW:W('Jul',1,27),
   window:'22 weeks · from 3 Feb 2027',users:'152+',usersN:152,
@@ -3012,15 +3014,15 @@ const USERS=[
  {r:'Guadalajara (MX)',u:12,col:'#C9D3DD',iag:1,mdg:1,s4:'Live'},
  {r:'Central Europe',u:47,col:'#FF9933',iag:1,mdg:1,s4:'1 Feb 2027'},
  {r:'Monterrey (MX)',u:20,col:'#F2C14E',iag:0,mdg:1,s4:'1 Mar 2027'},
- {r:'Asia',u:99,col:'#2A9D8F',iag:0,mdg:1,s4:'5 Apr 2027'},
+ {r:'Asia',u:99,col:'#2A9D8F',iag:0,mdg:1,s4:'5 May 2027'},
  {r:'UK + Dundalk',u:152,col:'#5FA8E8',iag:0,mdg:0,s4:'5 Jul 2027'},
  {r:'USA + Southern',u:618,col:'#B98AE0',iag:0,mdg:0,s4:'1 Oct 2027'}];
 
 const RISKS=[ 
- [1,'High','Overlapping go-lives on one team','CE hypercare (weeks of 1 – 22 Feb) overlaps Monterrey cutover (week of 22 Feb); IAG goes live 1 Apr and Asia 5 Apr; MDG and QMS Phase 1 on 1 May; Ariba and QMS Phase 2 on 1 Jul','Named team per wave with backfill; no two cutovers in one week; resources reviewed at each steerco','PMO',1,'CE hypercare overlaps Monterrey cutover (week of 22 Feb); IAG 1 Apr, Asia 5 Apr, MDG and QMS P1 1 May, Ariba and QMS P2 1 Jul','Named team per wave with backfill; no two cutovers in one week'],
- [2,'High','SAP release upgrades','Feb and Aug upgrade windows fall in CE hypercare, Monterrey UAT and cutover, Asia SIT and the USA + Southern pilot','Regression on the upgrade test tenant; no UAT, SIT or cutover in an upgrade window; transport freeze','Architecture lead, Test lead',0,'Feb and Aug upgrade windows fall in CE hypercare, Monterrey UAT and cutover, Asia SIT and the USA + Southern pilot','No UAT, SIT or cutover in an upgrade window; transport freeze'],
+ [1,'High','Overlapping go-lives on one team','CE hypercare (weeks of 1 – 22 Feb) overlaps Monterrey cutover (week of 22 Feb); IAG goes live 1 Apr; MDG and QMS Phase 1 on 1 May and Asia on 5 May, four days apart; Ariba and QMS Phase 2 on 1 Jul','Named team per wave with backfill; no two cutovers in one week; resources reviewed at each steerco','PMO',1,'CE hypercare overlaps Monterrey cutover (week of 22 Feb); IAG 1 Apr; MDG and QMS P1 1 May, Asia 5 May; Ariba and QMS P2 1 Jul','Named team per wave with backfill; no two cutovers in one week'],
+ [2,'High','SAP release upgrades','Feb and Aug upgrade windows fall in CE hypercare, Monterrey UAT and cutover, Asia build and the USA + Southern pilot','Regression on the upgrade test tenant; no UAT, SIT or cutover in an upgrade window; transport freeze','Architecture lead, Test lead',0,'Feb and Aug upgrade windows fall in CE hypercare, Monterrey UAT and cutover, Asia build and the USA + Southern pilot','No UAT, SIT or cutover in an upgrade window; transport freeze'],
  [3,'High','One shared tenant with live regions','Every rollout changes the tenant already live for Canada and Guadalajara (and later CE)','Clean core and design authority; regression suite on all live entities in each SIT/UAT','Architecture lead',0,'Every rollout changes the tenant already live for Canada and Guadalajara (and later CE)','Clean core and design authority; regression suite on all live entities'],
- [4,'Med','Workstreams land mid-wave','IAG Phase 1 goes live 1 Apr, four days before Asia; MDG (all five initial-wave regions, including Asia) and QMS Phase 1 go live 1 May, after Asia hypercare (to week of 26 Apr); Ariba and QMS Phase 2 go live 1 Jul','Joint integration test cycle; align data loads with MDG rules','PMO, workstream leads',1,'IAG Phase 1 goes live 1 Apr, four days before Asia; MDG and QMS P1 1 May, after Asia hypercare (to week of 26 Apr)','Joint integration test cycle; align data loads with MDG rules'],
+ [4,'Med','Workstreams land mid-wave','IAG Phase 1 goes live 1 Apr, during Asia UAT; MDG (all five initial-wave regions, including Asia) and QMS Phase 1 go live 1 May, four days before Asia, with all three cutovers in the week of 26 Apr; Ariba and QMS Phase 2 go live 1 Jul','Joint integration test cycle; align data loads with MDG rules','PMO, workstream leads',1,'MDG and QMS P1 go live 1 May, four days before Asia (5 May); the three cutovers share the week of 26 Apr','Joint integration test cycle; align data loads with MDG rules'],
  [5,'High','Central Europe testing window','14 weeks from 28 Oct to go-live; SIT runs to 8 Jan and end-user training to 15 Jan, across the holiday weeks; KSeF and NAV e-invoicing are statutory blockers','Early test access for KSeF/NAV; confirm holiday cover; Go / No-Go 25 Jan on readiness evidence','CE rollout lead',0,'SIT and training run into the holiday weeks; KSeF and NAV e-invoicing are statutory blockers','Early test access for KSeF/NAV; Go / No-Go 25 Jan on readiness evidence'],
  [6,'Med','Later waves need detailed baselines','Phase dates for Monterrey, Asia and UK + Dundalk are high-level; GSI scope and user counts are firmed up at each Prepare gate',"Baseline each wave's detailed plan at its Prepare gate; confirm users and GSI before Explore",'PMO, rollout leads',0,'Phase dates for Monterrey, Asia and UK + Dundalk are high-level until each Prepare gate',"Baseline each wave's detailed plan at its Prepare gate"],
  [7,'Med','Multi-country localization and adoption','Asia (HK, CN, SG, TW) and UK/IE tax and e-invoicing scoped in each Prepare phase; many languages and sites to bring along','Local tax review in each Prepare; change champions per site; readiness surveys before UAT and go-live','Rollout leads, OCM lead',0,'Asia and UK/IE tax and e-invoicing scoped in each Prepare phase; many languages and sites','Local tax review in each Prepare; change champions per site'],
@@ -3096,7 +3098,7 @@ function gantt(rows,o){
  const f=o.from,t=o.to,N=t-f+1,pct=w=>((w-f)/N*100);
  const mh=MONTHS.map(([m,s,n,y])=>{const a=Math.max(s,f),b=Math.min(s+n-1,t);return b<a?'':`<div style="grid-column:${a-f+1}/span ${b-a+1}">${m}${y&&s>=f&&!(o.noYr&&m==='Jan')?' '+y:''}</div>`}).join('');
  let bands='';
- if(8>=f&&8<=t)bands+=`<i class="hol" style="left:${pct(8)}%;width:${100/N}%" data-tip="<b>Holiday week</b><br>Dec 2026"></i>`;
+ if(8>=f&&8<=t)bands+=`<i class="hol" style="left:${pct(8.3)}%;width:${40/N}%" data-tip="<b>Holiday week</b><br>Dec 2026"></i>`;
  for(const[a,b]of UPG){if(b<f||a>t)continue;const A=Math.max(a,f),B=Math.min(b,t+1);bands+=`<i class="up" style="left:${pct(A)}%;width:${(B-A)/N*100}%"></i>`}
  bands+=`<i class="play"></i>`;
  const body=rows.map(r=>{
@@ -3604,7 +3606,7 @@ function mpHTML(R){
  const N=53,pc=x=>(x/N*100)+'%';
  const hd=MONTHS.map(([m,s,n,y])=>`<span style="left:${pc(s)};width:${n/N*100}%">${m}${y?' '+y:''}</span>`).join('');
  const lines=MONTHS.slice(1).map(m=>`<i class="ml" style="left:${pc(m[1])}"></i>`).join('');
- const bands=`<i class="hb" style="left:${pc(8)};width:${100/N}%"></i>`+UPG.map(([a,b])=>`<i class="ub" style="left:${pc(a)};width:${(b-a)/N*100}%"></i>`).join('');
+ const bands=`<i class="hb" style="left:${pc(8.3)};width:${40/N}%"></i>`+UPG.map(([a,b])=>`<i class="ub" style="left:${pc(a)};width:${(b-a)/N*100}%"></i>`).join('');
  const rows=R.map(r=>{
   if(r.sec)return `<div class="mps"><b>${esc(r.sec)}</b></div>`;
   const nl=r.bars?lanes(r.bars):1;
@@ -3656,9 +3658,9 @@ function x5HTML(R){
  const mOf=wk=>MONTHS.findIndex(([m,s,n])=>wk>=s&&wk<s+n);
  const golive=MONTHS.map(()=>[]);rows.forEach(r=>{if(r.go!=null)golive[mOf(r.go)].push(r)});
  const cal=MONTHS.map(([m,s,n,y],i)=>{const g=golive[i];
-  const tags=(i===1?`<span class="p6tg hol" style="left:${(X5HOL-s)/n*100}%;width:${100/n}%"></span>`:'')+UPG.filter(([a])=>a>=s&&a<s+n).map(([a,b])=>`<span class="p6tg up" style="left:${(a-s)/n*100}%;width:${(b-a)/n*100}%"></span>`).join('');
+  const tags=(i===1?`<span class="p6tg hol" style="left:${(X5HOL+.3-s)/n*100}%;width:${40/n}%"></span>`:'')+UPG.filter(([a])=>a>=s&&a<s+n).map(([a,b])=>`<span class="p6tg up" style="left:${(a-s)/n*100}%;width:${(b-a)/n*100}%"></span>`).join('');
   return `<div class="p6m${g.length?' has':''}${i%2?' alt':''}" style="left:${pc(s)}%;width:${pc(n)}%">${tags}<div class="p6mn"><b>${m}</b>${y?`<small>${y}</small>`:''}</div><div class="p6gl">${(()=>{const D={};g.forEach(r=>{const d=r.goTxt.replace(/ 20\d\d$/,'');(D[d]=D[d]||[]).push(r)});return Object.entries(D).sort((x,y)=>parseInt(x[0])-parseInt(y[0])).map(([d,L])=>`<div class="p6chip" style="--c:${L[0].col}"><em>${esc(d)}</em><span>${L.map(r=>`<button data-f="${r.kind}:${r.id}" title="Go-live ${esc(r.lab)} · ${esc(r.goTxt)}">${esc(r.short)}</button>`).join(' · ')}</span></div>`).join('')})()}</div></div>`}).join('');
- const grid=MONTHS.map(([m,s,n],i)=>`<i class="p6gr${i%2?' alt':''}" style="left:${pc(s)}%;width:${pc(n)}%"></i>`).join('')+UPG.map(([a,b])=>`<i class="p6up" style="left:${pc(a)}%;width:${pc(b-a)}%"></i>`).join('')+`<i class="p6hol" style="left:${pc(X5HOL)}%;width:${pc(1)}%"></i>`;
+ const grid=MONTHS.map(([m,s,n],i)=>`<i class="p6gr${i%2?' alt':''}" style="left:${pc(s)}%;width:${pc(n)}%"></i>`).join('')+UPG.map(([a,b])=>`<i class="p6up" style="left:${pc(a)}%;width:${pc(b-a)}%"></i>`).join('')+`<i class="p6hol" style="left:${pc(X5HOL+.3)}%;width:${pc(.4)}%"></i>`;
  const piece=(b,s,e,lane,nl,first,last,lab,big)=>{const wpx=(e-s+1)*PW,nm=b.n||P5N[b.k],fs=big&&nl<2?5.7:5.5,fit=lab&&wpx>=nm.length*fs+(b.k==='run5'?28:14);
   return `<div class="p6b${b.ge?' ge':''}${nl>1?' l2 ln'+lane:''}${first?' f':''}${last?' z':''}" data-k="${b.k}" title="${esc(nm+' · '+(b.t||monR(b.s,b.e)))}" style="left:${pc(s)}%;width:${pc(e-s+1)}%;--c:${b.c||P5C[b.k]};--t:${b.tc||P5T[b.k]}"><span>${fit?esc(nm):''}</span></div>`};
  let ri=0;
@@ -3709,7 +3711,7 @@ function kchart(o){
  const groups=[];o.rows.forEach(r=>{const key=r.gk||r.k;let g=groups.find(x=>x.key===key);if(!g){g={key,k:r.k,rows:[]};groups.push(g)}g.rows.push(r)});
  const hd=MONTHS.map(([m,s,n,y])=>{const a=Math.max(s,o.from),b=Math.min(s+n,o.to);return b<=a?'':`<span style="left:${pc(a)};width:${pw(a,b)}">${b-a<2?'':m+(y&&s>=o.from?' '+y:'')}</span>`}).join('');
  const lines=MONTHS.map(m=>m[1]).filter(s=>s>o.from&&s<o.to).map(s=>`<i class="ml" style="left:${pc(s)}"></i>`).join('');
- let bands='';if(8>=o.from&&8<o.to)bands+=`<i class="hb" style="left:${pc(8)};width:${pw(8,9)}"></i>`;
+ let bands='';if(8>=o.from&&8<o.to)bands+=`<i class="hb" style="left:${pc(8.3)};width:${pw(8.3,8.7)}"></i>`;
  UPG.forEach(([a,b])=>{if(b<=o.from||a>=o.to)return;const A=Math.max(a,o.from),B=Math.min(b,o.to);bands+=`<i class="ub" style="left:${pc(A)};width:${pw(A,B)}"></i>`});
  const gl=o.gl?`<i class="kgo" style="left:${pc(o.gl.x)}"></i>`:'';
  const bar=(b,cls,st)=>{const wp=(b.e-b.s)/N*PXW,txt=b.txt||'',fit=wp>=txt.length*6.3+12;
@@ -3750,7 +3752,7 @@ function usaRows(){const R=USK.map(([k,lab,s,e,f])=>({k,lab,s,e:e+1,txt:f==='sta
 /* workstream key activities, taken from each V2.0 SOW (phases and deliverables) */
 const WSK={
  iag:[['prep','Kick-off, charter, IAG tenant set-up',9,9],['explore','Role design and SoD ruleset workshops',10,12],['real','IAG build: tenant, SoD rules, business roles',13,17],['real','Training',18,19],['real','UAT (aligned to the S/4HANA UAT)',18,19],['dep','Cutover and go / no-go',20,20],['dep','Go-live',21,21,'star'],['run5','Post-go-live support',21,24],['real','Phase 2: Freshservice and UKG integrations',25,36],['run5','Phase 2 hypercare',37,40]],
- mdg:[['prep','Kick-off, charter and project plan',9,10],['explore','Governance model, workflow and data-quality design',10,13],['real','Build: data models, workflows, DQ rules, replication',14,19],['real','Training',20,20],['real','UAT',22,23],['dep','Cutover and initial load',24,24],['dep','Go-live',25,25,'star'],['run5','Hypercare and handover',25,28]],
+ mdg:[['prep','Kick-off, charter and project plan',9,10],['explore','Governance model, workflow and data-quality design',10,13],['real','Build: data models, workflows, DQ rules, replication',14,19],['real','Training',20,20],['real','SIT',20,20],['real','UAT',22,23],['dep','Cutover and initial load',24,24],['dep','Go-live',25,25,'star'],['run5','Hypercare and handover',25,28]],
  ariba:[['prep','Kick-off, charter, realm readiness',9,10],['explore','Fit-to-standard and solution design',10,14],['real','Build: Sourcing, Contracts, SLP, Invoicing, CIG',14,26],['real','Mock load',25,26],['real','SIT',27,28],['real','Training',27,28],['real','UAT',28,31],['dep','Cutover',32,32],['dep','Go-live',33,33,'star'],['run5','Hypercare and handover',33,36]],
  qms:[['prep','Phase 1 · Kick-off, charter, backlog',9,10],['prep','Phase 2 · Kick-off',25,25],['explore','Phase 1 · Process design (sampling, DMR, CAPA)',11,12],['explore','Phase 2 · Process design (supplier evaluation, KPIs)',26,26],['real','Phase 1 · Build (inspections, notifications)',13,18],['real','Phase 1 · Training',19,20],['real','Phase 1 · Mock load, SIT and UAT',19,22],['real','Phase 2 · Build and training',27,30],['real','Phase 2 · Testing',31,31],['dep','Phase 1 · Cutover',23,24],['dep','Phase 1 · Go-live',25,25,'star'],['dep','Phase 2 · Cutover',32,32],['dep','Phase 2 · Go-live',33,33,'star'],['run5','Phase 1 · Hypercare',25,28],['run5','Phase 2 · Hypercare',33,36]]};
 function wsKRows(w){return WSK[w.id].map(([k,lab,s,e,f])=>({k,lab,s,e:e+1,txt:f==='star'?(w.id==='qms'?(s===25?'1 May 2027':'1 Jul 2027'):w.goTxt):wkRng(s,e),star:f==='star',ind:f==='ind'}))}
@@ -3781,12 +3783,12 @@ function kcWave(w){if(w.id==='ce')return `<div class="kcw">${ceGantt()}</div>`;
  let rows,from,to,gl;
  if(w.id==='ce'){rows=ceRows();from=-1;to=19;gl={x:dX('2027-02-01'),txt:'Go-live Mon 1 Feb 2027'}}
  else if(w.id==='na'){rows=phaseRows(w);from=8.5;to=49;gl={x:45,txt:'Go-live Fri 1 Oct 2027'}}
- else{rows=phaseRows(w);from=Math.min(...rows.map(r=>r.s))-1;to=Math.max(...rows.map(r=>r.e))+1;gl={x:w.goW,txt:'Go-live '+w.goTxt}}
+ else{rows=phaseRows(w);from=Math.min(...rows.map(r=>r.s))-1;if(from===8)from=9;to=Math.max(...rows.map(r=>r.e))+1;gl={x:w.goW,txt:'Go-live '+w.goTxt}}
  const rh=w.id==='ce'?21.6:24;
  rows.push(ocmRow(rows,from,to,w.id==='ce'?rh:36));
  const note=w.id==='ce'?'Dates from the Central Europe detailed plan.':'Phase dates come from this region\'s plan. The listed activities are KaarTech\'s standard activities for each phase; activity dates are set in each region’s detailed plan.';
  return `<div class="kcw">${kchart({rows,from,to,gl,rh,cls:w.id==='ce'?'':'kph',corner:w.name+' · key activities',W:1040})}<p class="kn muted">${note}</p></div>`}
-function wsPlan(w){const rows=wsKRows(w),from=Math.min(...rows.map(r=>r.s))-1,to=Math.max(...rows.map(r=>r.e))+1;
+function wsPlan(w){const rows=wsKRows(w),from0=Math.min(...rows.map(r=>r.s))-1,from=from0===8?9:from0,to=Math.max(...rows.map(r=>r.e))+1;
  return `<div class="kcw">${kchart({rows,from,to,rh:rows.length>12?23:28,corner:w.name+' · key activities',indTxt:'Indicative timing',W:1040})}</div>`}
 
 /* ===== USA + Southern dashboard · v4.1 (Arpith's direction, 14 Dec 2026) ===== */
@@ -4029,7 +4031,7 @@ function ceGantt(){
  const phases=[['Prepare','2026-10-28','2026-11-12','#A9C4DF','#0D2E4A'],['Explore','2026-10-30','2026-12-11','#5C9BD4'],['Realize','2026-11-23','2027-01-20','#1D5F9A'],['Deploy','2026-12-28','2027-02-01','#0F8F8F'],['Run','2027-02-01','2027-03-10','#F28C28','#0D2E4A']];
  return rgantt({from:T0,to:T1,months,cols,corner:'Central Europe · key activities',colLab:'w/c',groups,rh:18,W:1110,
   phases:phases.map(([lab,a,b,c,t])=>({lab,s:gD(a),e:gD(b)+DAY,c,t})),
-  phases2:phases,bands:[{s:gD('2026-12-28'),e:gD('2027-01-04'),cls:'hol',t:'Holiday week'},{s:gD('2027-02-08'),e:gD('2027-03-01'),cls:'up',t:'SAP upgrade window'}],go:{d:gD('2027-02-01'),txt:''},phStack:1,
+  phases2:phases,bands:[{s:gD('2026-12-28')+2.1*DAY,e:gD('2026-12-28')+4.9*DAY,cls:'hol',t:'Holiday week'},{s:gD('2027-02-08'),e:gD('2027-03-01'),cls:'up',t:'SAP upgrade window'}],go:{d:gD('2027-02-01'),txt:''},phStack:1,
   legend:['<span><i class="lg1"></i>SAP upgrade window</span>','<span><i class="lg4"></i>Holiday week</span>','<span><i class="lg2">★</i>Go-live Monday 1 Feb 2027</span>','<span class="muted">Dates from the Central Europe detailed plan · columns are weeks commencing Monday.</span>']})}
 
 /* ===== Built to succeed · USA + Southern (Arpith's eight success enablers) ===== */
