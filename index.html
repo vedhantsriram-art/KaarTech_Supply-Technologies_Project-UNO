@@ -1113,6 +1113,38 @@ body.mob .rtop,body.mob .rfoot{flex-direction:column;align-items:flex-start}body
 .steps6{margin-top:20px}
 .s6 span{font-size:14.5px}
 .ocm>.dark>div:last-child{gap:5px!important;padding-bottom:14px!important}
+
+/* OCM change strategy and approach (15 Dec 2026) */
+#v-ocm-approach .card{border-radius:18px;box-shadow:0 14px 30px -22px rgba(13,46,74,.45)}
+#v-ocm-approach .vp[data-vp="0"]{height:100%}
+#v-ocm-approach .oa1{display:grid;grid-template-rows:minmax(0,1fr) minmax(0,1.15fr);gap:16px;height:100%}
+#v-ocm-approach .oa1>.card{display:flex;flex-direction:column}
+#v-ocm-approach .oagg{flex:1;grid-auto-rows:1fr}
+#v-ocm-approach .oajr{flex:1}
+#v-ocm-approach .oah{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+#v-ocm-approach .oah .muted{font-size:15.5px}
+#v-ocm-approach .oab{display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;color:#fff;font-weight:700;font-size:16px}
+#v-ocm-approach .oag{padding:16px 18px 18px}
+#v-ocm-approach .oag .oab{background:#2A9DB8}
+#v-ocm-approach .oaj .oab{background:#7B5EA7}
+#v-ocm-approach .oagg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#v-ocm-approach .oagi{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);min-height:64px}
+#v-ocm-approach .oagi b{font-size:16px;font-weight:600;line-height:1.3;color:var(--ink)}
+#v-ocm-approach .oagk{width:40px;height:40px;flex:none;border-radius:12px;display:grid;place-items:center;background:var(--navy);color:var(--orange);font-size:20px}
+#v-ocm-approach .oagk svg{width:22px;height:22px}
+#v-ocm-approach .oaj{padding:16px 18px 20px}
+#v-ocm-approach .oajr{display:flex;align-items:stretch;gap:6px}
+#v-ocm-approach .oajs{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:18px 10px 16px;border-radius:16px;border:1px solid color-mix(in srgb,var(--jc) 30%,transparent);background:color-mix(in srgb,var(--jc) 8%,var(--card));text-align:center}
+#v-ocm-approach .oajk{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:30px;color:#fff;background:radial-gradient(circle at 32% 26%,color-mix(in srgb,var(--jc) 45%,#fff) 0,var(--jc) 55%,color-mix(in srgb,var(--jc) 65%,#0D2E4A) 100%);box-shadow:inset 0 2px 4px rgba(255,255,255,.45),0 8px 16px -6px color-mix(in srgb,var(--jc) 70%,transparent)}
+#v-ocm-approach .oajk svg{width:30px;height:30px;color:#fff;stroke:#fff}
+#v-ocm-approach .oajs b{font-size:19px;font-weight:700;color:var(--jc)}
+:root[data-theme=dark] #v-ocm-approach .oajs b{color:color-mix(in srgb,var(--jc) 55%,#fff)}
+#v-ocm-approach .oajn{font-size:13.5px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+#v-ocm-approach .oaja{align-self:center;color:var(--muted);flex:none}
+#v-ocm-approach .oak .c5l{flex:1 1 auto!important;justify-content:flex-start;padding-bottom:14px!important}
+#v-ocm-approach .oak .c5l li{font-size:16px}
+#v-ocm-approach .oak .c5 h4{min-height:96px}
+@media (max-width:1100px){#v-ocm-approach .oagg{grid-template-columns:repeat(2,minmax(0,1fr))}#v-ocm-approach .oajr{flex-wrap:wrap}#v-ocm-approach .oaja{display:none}#v-ocm-approach .oajs{flex:1 1 30%}}
 /* v6 OCM deliverables */
 .c5{position:relative}
 .vp .c5 h4{display:block;position:relative}.c5e{float:right;font-size:26px;line-height:1;margin-left:8px}
@@ -2771,6 +2803,20 @@ i.zH,.uis.zH{background:#7E57C2}
 .slist.many{gap:5px!important;align-content:start}.slist.many .srow{padding-top:6px!important;padding-bottom:6px!important;min-height:0!important}
 /* qa14: never clip the Next label */
 .rnav .btn.pri{width:auto;min-width:236px}.rnav .btn .nx small{max-width:none;overflow:visible;text-overflow:clip}
+
+/* subtabs: the active sub-section lists its pages as numbered pills (15 Dec 2026) */
+.subtabs{align-items:center}
+.subtabs .stg{display:inline-flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);margin-right:4px}
+.subtabs .stg>button.on{cursor:pointer}
+.subtabs .stp{display:inline-flex;align-items:center;gap:2px;padding-left:4px}
+.subtabs .stp button{height:28px;padding:0 12px 0 5px;display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:600;color:var(--ld51)}
+.subtabs .stp button i{font-style:normal;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12.5px;font-weight:700;background:var(--line);color:var(--ink)}
+.subtabs .stp button.cur{background:var(--card);color:var(--lx);box-shadow:0 2px 8px rgba(13,46,74,.16);cursor:default}
+.subtabs .stp button.cur i{background:var(--lx2);color:#fff}
+:root[data-theme=dark] .subtabs .stp button.cur{color:#fff}
+#v-signavio .vh.hasSub .vtabs{gap:6px}
+#v-signavio .vh.hasSub .vtabs button{font-size:15px;padding:6px 14px 6px 6px;gap:8px}
+.subtabs button small{margin-left:6px;font-size:12.5px;font-weight:700;opacity:.65}
 </style>
 </head>
 <body>
@@ -3116,7 +3162,7 @@ function rr(g,x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);
 const DPH={ce:'p_facilities',mty:'p_bins',asia:'p_aisles',uk:'p_linewalk',na:'p_parkohio',iag:'p_team',mdg:'p_data',ariba:'p_kanban',qms:'p_quality'};
 const CPH=['p_warehouse','p_warehouse','p_warehouse','p_forklift','p_aisles','p_kanban','p_team','p_measure'];
 const CEM=['🏠','📋','🚀','🗓️','🌍','🧩','🤝','🛡️'];
-const KEM={'ce-acts':'📋',approach:'🧭',journey:'🛫',agenda:'📋',plan:'🗓️',phases:'🧱',succeed:'🏛️',rollouts:'🌍',workstreams:'🧩',coverage:'👥',ocm:'🤝','ocm-plan':'📋',signavio:'🔁',architecture:'🏗️',testing:'🧪',risks:'⚠️',assumptions:'📌',capacity:'🔥',governance:'⚖️'};
+const KEM={'ce-acts':'📋',approach:'🧭',journey:'🛫',agenda:'📋',plan:'🗓️',phases:'🧱',succeed:'🏛️',rollouts:'🌍',workstreams:'🧩',coverage:'👥',ocm:'🤝','ocm-approach':'🧩','ocm-plan':'📋',signavio:'🔁',architecture:'🏗️',testing:'🧪',risks:'⚠️',assumptions:'📌',capacity:'🔥',governance:'⚖️'};
 const FL={
  PL:'<rect width="30" height="10" fill="#fff"/><rect y="10" width="30" height="10" fill="#DC143C"/>',
  CZ:'<rect width="30" height="10" fill="#fff"/><rect y="10" width="30" height="10" fill="#D7141A"/><path d="M0 0L15 10L0 20Z" fill="#11457E"/>',
@@ -3138,7 +3184,7 @@ const CH=[
  {name:'Master plan',sub:'Every rollout and workstream, week by week',steps:[['plan','Plan on a page']]},
  {name:'Rollouts',sub:'Five regional waves onto one tenant',steps:[['rollouts','Five regional rollouts']]},
  {name:'Workstreams',sub:'IAG · MDG · Ariba · QMS',steps:[['workstreams','IAG, MDG, Ariba and QMS']]},
- {name:'Change & process',sub:'OCM · Signavio · Architecture · Testing',steps:[['ocm','Organizational change management'],['ocm-plan','OCM deliverables and owners'],['architecture','Enterprise architecture'],['signavio','Signavio process excellence'],['testing','Testing and deployment flow']],groups:[['Change Management',['ocm','ocm-plan']],['EA',['architecture']],['Process & Testing',['signavio','testing']]]},
+ {name:'Change & process',sub:'OCM · Signavio · Architecture · Testing',steps:[['ocm','Organizational change management'],['ocm-approach','Change strategy and approach'],['ocm-plan','OCM deliverables and owners'],['architecture','Enterprise architecture'],['signavio','Signavio process excellence'],['testing','Testing and deployment flow']],groups:[['Change Management',['ocm','ocm-approach','ocm-plan']],['EA',['architecture']],['Process & Testing',['signavio','testing']]]},
  {name:'Risks & resourcing',sub:'Risks · Assumptions · Capacity · Governance',steps:[['risks','Risks and mitigations'],['assumptions','Assumptions'],['capacity','Resource heat map'],['governance','Governance and terms']]}];
 const SUBOF=id=>{for(const c of CH)for(const g of (c.groups||[]))if(g[1].includes(id))return g[0];return null};
 const FLAT=[];CH.forEach((c,ci)=>c.steps.forEach((s,si)=>FLAT.push({ci,si,id:s[0],title:s[1]})));
@@ -3303,6 +3349,24 @@ V['ocm-plan']=()=>{const cols=[['Discover / Prepare','Set the foundation','#93A4
  <div class="vp" data-vp="1"><div class="owners">${own.map((o,i)=>`<div class="own"><span class="owe">${['🔍','📋','👥','📣','🎓','✅','📈','🔄'][i]}</span><span class="ph2">${o[3]}</span><b>${o[0]}</b><span class="muted">${o[1]}</span><span class="who">${I('user-round')}${o[2]}</span></div>`).join('')}</div></div></div>
  </div>`};
 
+V['ocm-approach']=()=>{
+ const goals=[['🧭','Leadership alignment & culture'],['👥','Stakeholder relationship management & team working'],['📣','Communications & engagement'],['🔗','Change network'],['🏢','Organizational development & readiness'],['🏅','Celebrations'],['📈','Benefits realization'],['🌱','Sustainability']];
+ const jour=[['🔭','Awareness','#5F7A99'],['💡','Understanding','#A33A3A'],['🤝','Acceptance','#2E9E5B'],['🧩','Adoption','#6B4E9B'],['📋','Commitment','#2A8C9D']];
+ const acts=[['Make Culture for Change','🧭','#164D7C',['Leader workshops (1 hr engagements to learn goals and challenges, and 30 min monthly follow-ups to reinforce)','Leader “roadmap” to guide how to model and socialize the shared vision for the change','Build relationships and trust with key stakeholder groups']],
+  ['Know the Change','🔍','#5F95C8',['Change impact assessments (60-90 min workshop to understand the people, process and tech effects on the business)','Stakeholder analysis (understand how each group likes communications, training, help, etc.)','Learn regional and departmental specifics']],
+  ['Prepare for Change','🧰','#93A4B5',['Develop a network within the org that can lead and support','Prepare and deploy communications (emails, town halls, info sessions); create leader and team toolkits','Offer engagement opportunities','Develop training materials','Identify celebrations']],
+  ['Deploy the Change','🚀','#E8741E',['Conduct training','Perform readiness exercises (testing, mock go-lives, execute checklists)','Go-live communications','Hypercare plans (offer office hours and info sessions)','Leader updates on adoption metrics']],
+  ['Sustain the Change','🌱','#2A9D8F',['Set up operational handovers, such as support structures, and communicate','Lessons learned conducted and incorporated','Continuous improvement and knowledge management in place']]];
+ const prin=['Structured','Tailored','Scalable','Responsive','Engaging','Business-driven','Team centric','Role specific'];
+ return `<div class="wrap"><div class="vh reveal"><div><div class="kick">Change strategy</div><h2>Change strategy and approach</h2><p>${prin.join(' · ')}</p></div>${VT([['🎯 Goals and journey'],['📋 Key activities (examples)']])}</div>
+ <div class="vps"><div class="vp on" data-vp="0"><div class="oa1">
+  <div class="card oag"><div class="oah"><span class="oab">Strategic goals</span><span class="muted">Eight goals the change approach works toward</span></div>
+   <div class="oagg">${goals.map(g=>`<div class="oagi"><span class="oagk">${g[0]}</span><b>${g[1]}</b></div>`).join('')}</div></div>
+  <div class="card oaj"><div class="oah"><span class="oab">Organizational journey</span><span class="muted">How people move through the change</span></div>
+   <div class="oajr">${jour.map((j,i)=>`<div class="oajs" style="--jc:${j[2]}"><span class="oajk">${j[0]}</span><b>${j[1]}</b><span class="oajn">Step ${i+1}</span></div>${i<4?`<span class="oaja">${I('chevron-right')}</span>`:''}`).join('')}</div></div>
+ </div></div>
+ <div class="vp" data-vp="1"><div class="cols5 oak">${acts.map(c=>`<div class="c5" style="--pc:${c[2]}"><h4 style="background:${c[2]}"><span class="c5e">${c[1]}</span>${c[0]}</h4><ul class="c5l">${c[3].map(d=>`<li><i>✓</i>${d}</li>`).join('')}</ul></div>`).join('')}</div></div></div>
+ </div>`};
 const VT=(tabs)=>`<div class="vtabs" role="tablist">${tabs.map((t,i)=>`<button class="${i?'':'on'}" data-vt="${i}">${/^[A-Za-z0-9]/.test(t[0])?`<i>${i+1}</i>`:''}${t[0]}</button>`).join('')}</div>`;
 const VP=(tabs)=>`<div class="vps">${tabs.map((t,i)=>`<div class="vp ${i?'':'on'}" data-vp="${i}">${t[1]}</div>`).join('')}</div>`;
 V.signavio=()=>{
@@ -4523,9 +4587,10 @@ IMMR=true;onGo(cur);
 function lexAcc(){document.querySelectorAll('.vh h2:not([data-acc])').forEach(h=>{h.dataset.acc=1;if(h.children.length||h.childNodes.length!==1)return;const t=h.textContent;let k=t.lastIndexOf(', ');if(k>0&&t.length-k>6)k+=2;else{const w=t.split(' ');if(w.length<4)return;k=t.length-w.slice(-2).join(' ').length}const a=t.slice(0,k),b=t.slice(k);h.textContent=a;const sp=document.createElement('span');sp.className='acc';sp.textContent=b;h.appendChild(sp)})}
 let lexT=0;new MutationObserver(()=>{if(!lexT)lexT=requestAnimationFrame(()=>{lexT=0;lexAcc()})}).observe(document.body,{childList:true,subtree:true});lexAcc();
 /* ===== Round 8: Sub-sections (Change & process groups, or the pages of any multi-page section) as a second row of pill tabs under each page title (Ved, 10 Dec) ===== */
+const STSH={ocm:'Why OCM','ocm-approach':'Change strategy','ocm-plan':'Deliverables and owners',signavio:'Signavio',testing:'Testing'};
 const lexGr=c=>c.groups||(c.steps.length>1?c.steps.map(t=>[t[1],[t[0]]]):[]);
-function lexSub(){CH.forEach(c=>{const GR=lexGr(c);GR.forEach(g=>g[1].forEach(id=>{const v=document.getElementById('v-'+id);if(!v)return;const vh=v.querySelector('.vh'),h=vh&&vh.querySelector(':scope>div:first-child');if(!h||h.querySelector('.subtabs'))return;vh.classList.add('hasSub');h.insertAdjacentHTML('beforeend',`<div class="subtabs" role="tablist">${GR.map(G=>`<button role="tab" class="${G===g?'on':''}" data-g5="${FLAT.findIndex(f=>f.id===G[1][0])}">${esc(G[0])}</button>`).join('')}</div>`)}))})}
-document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-g5]');if(!b||b.classList.contains('on'))return;e.stopPropagation();go(+b.dataset.g5)});
+function lexSub(){CH.forEach(c=>{const GR=lexGr(c);GR.forEach(g=>g[1].forEach(id=>{const v=document.getElementById('v-'+id);if(!v)return;const vh=v.querySelector('.vh'),h=vh&&vh.querySelector(':scope>div:first-child');if(!h||h.querySelector('.subtabs'))return;vh.classList.add('hasSub');h.insertAdjacentHTML('beforeend',`<div class="subtabs" role="tablist">${GR.map(G=>G===g&&G[1].length>1?`<span class="stg"><button role="tab" class="on" data-g5="${FLAT.findIndex(f=>f.id===G[1][0])}">${esc(G[0])}</button><span class="stp">${G[1].map((pid,k)=>`<button role="tab" class="${pid===id?'cur':''}" aria-current="${pid===id?'page':'false'}" data-g5="${FLAT.findIndex(f=>f.id===pid)}"><i>${k+1}</i>${esc(STSH[pid]||FLAT.find(f=>f.id===pid).title)}</button>`).join('')}</span></span>`:`<button role="tab" class="${G===g?'on':''}" data-g5="${FLAT.findIndex(f=>f.id===G[1][0])}">${esc(G[0])}${G[1].length>1?`<small>${G[1].length}</small>`:''}</button>`).join('')}</div>`)}))})}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-g5]');if(!b||b.classList.contains('cur')||(b.classList.contains('on')&&!b.closest('.stg')))return;e.stopPropagation();go(+b.dataset.g5)});
 new MutationObserver(()=>requestAnimationFrame(lexSub)).observe(document.body,{childList:true,subtree:true});lexSub();
 
 }
